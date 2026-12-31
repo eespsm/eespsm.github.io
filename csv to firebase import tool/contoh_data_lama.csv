@@ -1,0 +1,6 @@
+part_number,eng_part_number,description,location,qty,uom,min_stock
+200348,705430003,conn header 4pos .100 vert gold,R1-A1,74,Ea,0
+200348,705430003,conn header 4pos .100 vert gold,R1-B1,62,Ea,0
+205059,70543-0005*,conn header 6pos .100 vert gold,R1-C1,1,Ea,0
+200346,705430001,conn header 2pos .100 vert gold,R1-D1,14,Ea,0
+200347,705430002,conn header 3pos .100 vert gold,R1-D1,1,Ea,0

@@ -1,16 +1,733 @@
 <!DOCTYPE html>
-<html>
-<meta name="viewport" content="width=device-width, user-scalable=no" charset="UTF-8, height:100vh">
+<html lang="en" data-theme="dark">
 <head>
-<title>EE PSM Components Inventory</title>
-<link href="https://sik.formulatrix.com/images/favicon.ico" rel="icon" title="Formulatrix Indonesia">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Component Inventory Search</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-  
-  <iframe src="https://script.google.com/a/formulatrix.com/macros/s/AKfycbzIa-g0q3f6imNg4E3sqnmE4-ih48aTu28wxgepkc7EiGEcOow7-fepRyLlXE8KjPdxIA/exec"
-          style="position: absolute; top: 0px; left: 0px; width: 100%; height: 100vh; border: none;"
-  </iframe>
+  <header class="topbar">
+    <div class="container topbar-content">
+      <div class="topbar-main">
+        <div class="topbar-brand">
+          <div class="topbar-title-row">
+            <img
+              src="https://sik.formulatrix.com/images/favicon.ico"
+              alt="Formulatrix Logo"
+              class="topbar-logo"
+            />
+            <h1>Component Inventory</h1>
+          </div>
+          <p class="subtitle" data-i18n="header.subtitle">Component search &amp; warehouse stock updates</p>
+        </div>
+        <div class="topbar-actions">
+          <div id="topbarSession" class="topbar-session hidden">
+            <span id="userEmailLabel" class="user-email"></span>
+            <span id="userRoleBadge" class="role-badge"></span>
+            <button type="button" id="logoutBtn" class="btn-outline btn-sm" data-i18n="header.logout">Log Out</button>
+          </div>
 
+          <button type="button" id="openLogsBtn" class="btn-outline btn-sm hidden">
+            <span data-i18n="header.log">Logs</span> <span id="logsCountBadge" class="pending-badge hidden">0</span>
+          </button>
+
+          <div id="adminMenuWrap" class="admin-menu-wrap hidden">
+            <button
+              type="button"
+              id="adminMenuToggleBtn"
+              class="btn-outline btn-sm admin-menu-trigger"
+              aria-haspopup="menu"
+              aria-expanded="false"
+              aria-controls="adminMenuDropdown"
+            >
+              <span data-i18n="header.adminMenu">Admin Menu</span>
+              <span id="adminMenuPendingBadge" class="pending-badge hidden">0</span>
+              <span class="admin-menu-caret" aria-hidden="true">▾</span>
+            </button>
+
+            <div id="adminMenuDropdown" class="admin-menu-dropdown hidden" role="menu">
+              <button type="button" id="manageUsersBtn" class="admin-menu-item" role="menuitem">
+                <span data-i18n="header.manageUsers">Manage Users</span>
+                <span id="pendingUsersBadge" class="pending-badge hidden">0</span>
+              </button>
+
+              <button type="button" id="openCsvModalBtn" class="admin-menu-item" role="menuitem" data-i18n="header.csvData">CSV</button>
+
+              <button type="button" id="openAddItemModalBtn" class="admin-menu-item" role="menuitem" data-i18n="header.addItem">Create New Item</button>
+
+              <button type="button" id="openEditItemModalBtn" class="admin-menu-item" role="menuitem" data-i18n="header.editItem">Edit Item</button>
+
+              <button type="button" id="openDeleteItemModalBtn" class="admin-menu-item" role="menuitem" data-i18n="header.deleteItem">Delete Item</button>
+
+              <div class="admin-menu-divider" role="separator"></div>
+
+              <label id="adminToggleWrap" class="admin-menu-item admin-menu-toggle" title="Enable admin mode to unlock Set Value (=)" data-i18n-title="header.adminModeTitle">
+                <input type="checkbox" id="adminModeToggle" />
+                <span data-i18n="header.adminMode">Admin Mode</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="button" id="openLoginBtn" class="btn-outline btn-sm" data-i18n="header.loginRegister">Sign In / Register</button>
+        </div>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language switch" data-i18n-aria-label="header.langSwitchAria">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appMain" class="container">
+    <!-- Banner Status Akun Pending / Nonaktif (untuk user yang bersangkutan) -->
+    <div id="accountStatusBanner" class="status-banner hidden" role="status"></div>
+
+    <!-- Banner Notifikasi Real-time Pendaftar Baru (khusus Admin) -->
+    <div id="adminPendingBanner" class="admin-pending-banner hidden" role="status"></div>
+
+    <!-- Panel Login & Registrasi -->
+    <section id="loginSection" class="login-panel hidden" aria-label="User Authentication" data-i18n-aria-label="auth.ariaLabel">
+      <div class="login-card">
+        <div class="login-header">
+          <div>
+            <h2 id="authPanelTitle" data-i18n="auth.loginTitle">Sign In to Warehouse Account</h2>
+            <p id="authPanelSubtitle" class="login-subtitle" data-i18n="auth.loginSubtitle">
+              Sign in to perform stock transactions. Guests or unapproved users can only view data.
+            </p>
+          </div>
+          <button type="button" id="closeLoginBtn" class="icon-close" aria-label="Close authentication panel" data-i18n-aria-label="auth.closeAria">&times;</button>
+        </div>
+
+        <div class="auth-tabs" role="tablist">
+          <button type="button" id="tabLoginBtn" class="auth-tab active" role="tab" aria-selected="true" data-i18n="auth.tabLogin">Sign In</button>
+          <button type="button" id="tabRegisterBtn" class="auth-tab" role="tab" aria-selected="false" data-i18n="auth.tabRegister">Create Account</button>
+        </div>
+
+        <!-- Form Login -->
+        <form id="loginForm" class="login-form">
+          <div class="form-group">
+            <label for="loginEmail" data-i18n="auth.emailLabel">Email</label>
+            <input type="email" id="loginEmail" required autocomplete="email" placeholder="name@company.com" data-i18n-placeholder="auth.emailPlaceholder" />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword" data-i18n="auth.passwordLabel">Password</label>
+            <div class="password-field">
+              <input type="password" id="loginPassword" required autocomplete="current-password" placeholder="Enter password..." data-i18n-placeholder="auth.passwordPlaceholder" />
+              <button
+                type="button"
+                class="toggle-password-btn"
+                data-target="loginPassword"
+                aria-label="Show password"
+                aria-pressed="false"
+                title="Show / hide password"
+                data-i18n-title="auth.togglePasswordTitle"
+              >
+                <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <svg class="icon-eye-off hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+              </button>
+            </div>
+            <div class="field-meta-row">
+              <button type="button" id="openForgotPasswordBtn" class="link-btn" data-i18n="auth.forgotPasswordBtn">Forgot Password?</button>
+            </div>
+          </div>
+          <p id="loginError" class="login-error hidden" role="alert"></p>
+          <div class="login-actions">
+            <button type="button" id="cancelLoginBtn" class="btn-outline" data-i18n="auth.continueViewOnly">Continue View Only</button>
+            <button type="submit" id="loginSubmitBtn" class="btn-primary" data-i18n="auth.signInBtn">Sign In</button>
+          </div>
+        </form>
+
+        <!-- Form Register -->
+        <form id="registerForm" class="login-form hidden">
+          <div class="form-group">
+            <label for="registerName" data-i18n="auth.nameLabel">Officer Name</label>
+            <input type="text" id="registerName" required autocomplete="name" placeholder="Example: John Doe" data-i18n-placeholder="auth.namePlaceholder" />
+          </div>
+          <div class="form-group">
+            <label for="registerEmail" data-i18n="auth.emailLabel">Email</label>
+            <input type="email" id="registerEmail" required autocomplete="email" placeholder="name@company.com" data-i18n-placeholder="auth.emailPlaceholder" />
+          </div>
+          <div class="form-group">
+            <label for="registerPassword" data-i18n="auth.newPasswordLabel">Password (min. 6 characters)</label>
+            <div class="password-field">
+              <input type="password" id="registerPassword" minlength="6" required autocomplete="new-password" placeholder="Create password..." data-i18n-placeholder="auth.newPasswordPlaceholder" />
+              <button
+                type="button"
+                class="toggle-password-btn"
+                data-target="registerPassword"
+                aria-label="Show password"
+                aria-pressed="false"
+                title="Show / hide password"
+                data-i18n-title="auth.togglePasswordTitle"
+              >
+                <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <svg class="icon-eye-off hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="registerPasswordConfirm" data-i18n="auth.confirmPasswordLabel">Confirm Password</label>
+            <div class="password-field">
+              <input type="password" id="registerPasswordConfirm" minlength="6" required autocomplete="new-password" placeholder="Repeat password..." data-i18n-placeholder="auth.confirmPasswordPlaceholder" />
+              <button
+                type="button"
+                class="toggle-password-btn"
+                data-target="registerPasswordConfirm"
+                aria-label="Show confirm password"
+                aria-pressed="false"
+                title="Show / hide password"
+                data-i18n-title="auth.togglePasswordTitle"
+              >
+                <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <svg class="icon-eye-off hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <p class="admin-hint" data-i18n-html="auth.registerHint">
+            New accounts are automatically registered as <strong>Staff</strong> with status <strong>Pending Admin Approval</strong> before they can modify stock.
+          </p>
+          <p id="registerError" class="login-error hidden" role="alert"></p>
+          <div class="login-actions">
+            <button type="button" id="cancelRegisterBtn" class="btn-outline" data-i18n="auth.cancelBtn">Cancel</button>
+            <button type="submit" id="registerSubmitBtn" class="btn-primary" data-i18n="auth.registerBtn">Register Now</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Ringkasan Stok -->
+    <section class="stats-grid" aria-label="Inventory Summary" data-i18n-aria-label="stats.ariaLabel">
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="stats.totalSku">Total Components (SKU)</span>
+        <strong id="statTotalSku" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="stats.lowStock">Low Stock</span>
+        <strong id="statLowStock" class="stat-value text-warning">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label" data-i18n="stats.outOfStock">Out of Stock</span>
+        <strong id="statOutOfStock" class="stat-value text-danger">0</strong>
+      </div>
+    </section>
+
+    <!-- Search Engine Bar -->
+    <section class="search-panel">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Type Part Number, Engineering P/N, or Description to start searching... (Press '/' to focus)"
+          data-i18n-placeholder="search.placeholder"
+          autocomplete="off"
+          autofocus
+        />
+        <button id="clearSearchBtn" class="clear-btn hidden" aria-label="Clear search" data-i18n-aria-label="search.clearAria">&times;</button>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-pills" role="group" aria-label="Filter Stock Status" data-i18n-aria-label="search.filterAria">
+          <button class="pill active" data-filter="all" data-i18n="search.filterAll">All</button>
+          <button class="pill" data-filter="safe" data-i18n="search.filterSafe">In Stock</button>
+          <button class="pill" data-filter="low" data-i18n="search.filterLow">Low Stock</button>
+          <button class="pill" data-filter="empty" data-i18n="search.filterEmpty">Out of Stock</button>
+        </div>
+        <span id="resultCount" class="result-count" data-i18n="search.waiting">Waiting for search keyword...</span>
+      </div>
+    </section>
+
+    <!-- Hasil Pencarian -->
+    <section id="resultsContainer" class="results-list" aria-live="polite"></section>
+    <div id="resultsPagination" class="results-pagination hidden">
+      <button type="button" id="showMoreResultsBtn" class="btn-outline btn-sm-compact">Show More (+50)</button>
+    </div>
+  </main>
+
+  <!-- Modal Update Qty -->
+  <div id="updateModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle" data-i18n="modal.updateTitle">Transaction &amp; Stock Update</h2>
+          <p id="modalSubtitle" class="modal-subtitle"></p>
+        </div>
+        <button type="button" id="closeModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+
+      <form id="updateStockForm" class="modal-body">
+        <div id="locationSelectGroup" class="form-group">
+          <label for="modalLocationSelect" data-i18n="modal.locationSelectLabel">Select Warehouse Location</label>
+          <select id="modalLocationSelect" required></select>
+        </div>
+
+        <div id="locationInfoRow" class="modal-info-row">
+          <div>
+            <span class="info-label" data-i18n="modal.selectedLocation">Selected Location</span>
+            <strong id="modalLocation" class="location-badge"></strong>
+          </div>
+          <div>
+            <span class="info-label" data-i18n="modal.currentStockAtLocation">Stock at This Location</span>
+            <strong id="modalCurrentQty" class="current-qty-text"></strong>
+          </div>
+        </div>
+
+        <div class="mode-selector" role="radiogroup" aria-label="Adjustment Type" data-i18n-aria-label="modal.adjustModeAria">
+          <label class="mode-option">
+            <input type="radio" name="adjustMode" value="out" checked />
+            <span data-i18n="modal.modeOut">Take (-)</span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="adjustMode" value="in" />
+            <span data-i18n="modal.modeIn">Add (+)</span>
+          </label>
+          <label id="setModeLabel" class="mode-option is-disabled" title="Admin only (enable Admin Mode in header)" data-i18n-title="modal.modeSetTitleLocked">
+            <input type="radio" name="adjustMode" value="set" disabled />
+            <span data-i18n="modal.modeSetLocked">Set Value (=) 🔒</span>
+          </label>
+        </div>
+        <p id="setModeHint" class="admin-hint" data-i18n-html="modal.setHintLocked">
+          Check <strong>Admin Mode</strong> in the header to unlock <strong>Set Value (=)</strong>.
+        </p>
+
+        <div class="form-group">
+          <label for="qtyAmountInput" data-i18n="modal.qtyLabel">Quantity</label>
+          <input type="number" id="qtyAmountInput" min="0" required placeholder="Enter a number..." data-i18n-placeholder="modal.qtyPlaceholder" />
+        </div>
+
+        <div class="preview-box">
+          <span data-i18n="modal.estimatedFinalQty">Estimated Final Stock:</span>
+          <strong id="previewNewQty">0</strong>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="cancelModalBtn" class="btn-outline" data-i18n="modal.cancelBtn">Cancel</button>
+          <button type="submit" id="saveStockBtn" class="btn-primary" data-i18n="modal.saveBtn">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<!-- Modal Lupa Password -->
+  <div id="forgotPasswordModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="forgotModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="forgotModalTitle" data-i18n="forgot.title">Reset Password</h2>
+          <p class="modal-subtitle" data-i18n="forgot.subtitle">Confirm your account email address before sending the password reset link.</p>
+        </div>
+        <button type="button" id="closeForgotModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+
+      <form id="forgotPasswordForm" class="modal-body">
+        <div class="form-group">
+          <label for="forgotEmailInput" data-i18n="forgot.emailLabel">Confirm Email</label>
+          <input type="email" id="forgotEmailInput" required autocomplete="email" placeholder="name@company.com" data-i18n-placeholder="auth.emailPlaceholder" />
+        </div>
+
+        <p class="admin-hint" data-i18n-html="forgot.note">
+          Note: A password reset link will be sent. Please check your email, including your <strong>spam</strong> and <strong>junk</strong> folders.
+        </p>
+
+        <p id="forgotPasswordError" class="login-error hidden" role="alert"></p>
+        <p id="forgotPasswordSuccess" class="status-banner hidden" role="status"></p>
+
+        <div class="modal-footer">
+          <button type="button" id="cancelForgotModalBtn" class="btn-outline" data-i18n="forgot.closeBtn">Close</button>
+          <button type="submit" id="sendResetEmailBtn" class="btn-primary" data-i18n="forgot.sendBtn">Send Reset Link</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  
+  <!-- Modal Riwayat Log Transaksi -->
+  <div id="logsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="logsModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="logsModalTitle" data-i18n="logs.title">Transaction Logs (Max. 100 Latest)</h2>
+          <p class="modal-subtitle" data-i18n="logs.subtitle">Component transaction history: timestamp, username, part number, action, and location.</p>
+        </div>
+        <button type="button" id="closeLogsModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="logsListContainer" class="logs-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Kelola User (Khusus Admin) -->
+  <div id="usersModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="usersModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="usersModalTitle" data-i18n="users.title">Manage Accounts &amp; Permissions</h2>
+          <p class="modal-subtitle" data-i18n="users.subtitle">Approve new registrations, deactivate accounts, or set user roles (Admin / Staff).</p>
+        </div>
+        <button type="button" id="closeUsersModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="usersListContainer" class="users-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Export & Import CSV (Khusus Admin) -->
+  <div id="csvModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="csvModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="csvModalTitle" data-i18n="csv.title">Export &amp; Import CSV</h2>
+          <p class="modal-subtitle" data-i18n="csv.subtitle">Admin-only backup and bulk sync for warehouse components (matching contoh_data_lama.csv format).</p>
+        </div>
+        <button type="button" id="closeCsvModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Export Section -->
+        <section class="csv-section">
+          <div class="csv-section-header">
+            <div>
+              <h3 data-i18n="csv.exportTitle">Export Backup CSV</h3>
+              <p class="csv-section-desc" data-i18n="csv.exportDesc">Download all components currently stored in Firestore as a CSV file.</p>
+            </div>
+            <button type="button" id="csvExportBtn" class="btn-outline" data-i18n="csv.exportBtn">Export Backup CSV</button>
+          </div>
+        </section>
+
+        <!-- Import Section -->
+        <section class="csv-section">
+          <div class="csv-section-header">
+            <div>
+              <h3 data-i18n="csv.importTitle">Import CSV to Firestore</h3>
+              <p class="csv-section-desc" data-i18n="csv.importDesc">Upload a CSV file with headers: part_number, eng_part_number, description, location, qty, uom, min_stock.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="csvFileInput" data-i18n="csv.fileLabel">Select CSV File</label>
+            <input type="file" id="csvFileInput" class="csv-file-input" accept=".csv,text/csv" />
+          </div>
+
+          <div class="mode-selector is-two-cols" role="radiogroup" aria-label="Import Mode" data-i18n-aria-label="csv.modeAria">
+            <label class="mode-option">
+              <input type="radio" name="csvImportMode" value="merge" checked />
+              <span data-i18n="csv.modeMerge">Merge / Upsert</span>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="csvImportMode" value="replace" />
+              <span data-i18n="csv.modeReplace">Replace All</span>
+            </label>
+          </div>
+          <p id="csvModeDesc" class="admin-hint" data-i18n="csv.modeMergeDesc">
+            Add new SKUs and update matching SKUs from CSV without deleting existing data.
+          </p>
+
+          <!-- Preview Diff -->
+          <div id="csvDiffBox" class="csv-diff-box hidden">
+            <div class="csv-diff-title" data-i18n="csv.diffTitle">Preview Diff (Before Executing)</div>
+            <div class="csv-diff-grid">
+              <div class="csv-diff-stat">
+                <span data-i18n="csv.diffRows">Valid Rows</span>
+                <strong id="csvDiffRows">0</strong>
+              </div>
+              <div class="csv-diff-stat">
+                <span data-i18n="csv.diffUniqueSkus">Unique SKUs</span>
+                <strong id="csvDiffUniqueSkus">0</strong>
+              </div>
+              <div class="csv-diff-stat">
+                <span data-i18n="csv.diffCreate">New</span>
+                <strong id="csvDiffCreate" class="text-safe">0</strong>
+              </div>
+              <div class="csv-diff-stat">
+                <span data-i18n="csv.diffUpdate">Updated</span>
+                <strong id="csvDiffUpdate" class="text-warning">0</strong>
+              </div>
+              <div class="csv-diff-stat" id="csvDiffDeleteStat">
+                <span data-i18n="csv.diffDelete">To Delete</span>
+                <strong id="csvDiffDelete" class="text-danger">0</strong>
+              </div>
+            </div>
+            <p id="csvSkippedWarning" class="admin-hint hidden"></p>
+          </div>
+
+          <p id="csvImportError" class="login-error hidden" role="alert"></p>
+
+          <!-- Double Safety Block for Replace All -->
+          <div id="csvReplaceGuard" class="csv-danger-box hidden">
+            <p id="csvReplaceWarningText" class="csv-danger-text"></p>
+            <div class="csv-danger-actions">
+              <button type="button" id="csvQuickBackupBtn" class="btn-outline btn-sm" data-i18n="csv.exportBtn">Export Backup CSV</button>
+            </div>
+            <label class="csv-confirm-check">
+              <input type="checkbox" id="csvReplaceCheckbox" />
+              <span data-i18n="csv.replaceConfirmCheck">I understand that components missing from this CSV will be permanently deleted.</span>
+            </label>
+            <div class="form-group">
+              <label for="csvReplaceInput" data-i18n="csv.replaceTypeLabel">Type REPLACE to confirm</label>
+              <input type="text" id="csvReplaceInput" autocomplete="off" placeholder="REPLACE" data-i18n-placeholder="csv.replaceTypePlaceholder" />
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" id="cancelCsvModalBtn" class="btn-outline" data-i18n="csv.closeBtn">Close</button>
+            <button type="button" id="csvRunImportBtn" class="btn-primary" disabled data-i18n="csv.runImportBtn">Run Import</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dialog Notifikasi Hasil Export / Import CSV -->
+  <div id="csvResultModal" class="modal-backdrop modal-backdrop-top hidden" role="dialog" aria-modal="true" aria-labelledby="csvResultTitle">
+    <div class="modal-card modal-card-compact">
+      <div id="csvResultHeader" class="modal-header csv-result-header">
+        <h2 id="csvResultTitle">CSV Result</h2>
+      </div>
+      <div class="modal-body">
+        <p id="csvResultMessage" class="csv-result-message"></p>
+        <div class="modal-footer">
+          <button type="button" id="csvResultOkBtn" class="btn-primary" data-i18n="csv.resultOkBtn">OK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Create New Item (Khusus Admin) -->
+  <div id="addItemModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="addItemModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="addItemModalTitle" data-i18n="addItem.title">Create New Item</h2>
+          <p class="modal-subtitle" data-i18n="addItem.subtitle">Add a new component directly to the Firestore inventory.</p>
+        </div>
+        <button type="button" id="closeAddItemModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+
+      <form id="addItemForm" class="modal-body">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="addPartNumber" data-i18n="addItem.partNumberLabel">Part Number</label>
+            <input type="text" id="addPartNumber" required autocomplete="off" placeholder="Example: 210910" data-i18n-placeholder="addItem.partNumberPlaceholder" />
+          </div>
+          <div class="form-group">
+            <label for="addEngPartNumber" data-i18n="addItem.epnLabel">Engineering P/N (EPN)</label>
+            <input type="text" id="addEngPartNumber" autocomplete="off" placeholder="Optional..." data-i18n-placeholder="addItem.epnPlaceholder" />
+          </div>
+        </div>
+
+        <div id="addExistingItemHint" class="add-existing-hint hidden">
+          <span data-i18n="addItem.existingDetectedHint">Existing item detected — metadata auto-filled. Enter new location(s) below.</span>
+          <div id="addExistingLocsList" class="add-existing-locs-list"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="addDescription" data-i18n="addItem.descriptionLabel">Description</label>
+          <input type="text" id="addDescription" autocomplete="off" placeholder="Example: CONN HEADER VERT 40POS 2.54MM" data-i18n-placeholder="addItem.descriptionPlaceholder" />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="addUom" data-i18n="addItem.uomLabel">UOM</label>
+            <input type="text" id="addUom" value="pcs" autocomplete="off" placeholder="pcs / Ea" data-i18n-placeholder="addItem.uomPlaceholder" />
+          </div>
+          <div class="form-group">
+            <label for="addMinStock" data-i18n="addItem.minStockLabel">Min Stock</label>
+            <input type="number" id="addMinStock" min="0" value="0" required />
+          </div>
+        </div>
+
+        <div class="csv-section">
+          <div class="add-locations-header">
+            <h3 data-i18n="addItem.locationsTitle">Locations &amp; Initial Stock</h3>
+            <button type="button" id="addLocationRowBtn" class="btn-outline btn-sm-compact" data-i18n="addItem.addLocationBtn">+ Add Location</button>
+          </div>
+          <div id="addLocationsList" class="add-locations-list"></div>
+        </div>
+
+        <p id="addItemError" class="login-error hidden" role="alert"></p>
+
+        <div class="modal-footer">
+          <button type="button" id="cancelAddItemBtn" class="btn-outline" data-i18n="modal.cancelBtn">Cancel</button>
+          <button type="submit" id="saveAddItemBtn" class="btn-primary" data-i18n="addItem.saveBtn">Save Item</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Edit Item (Khusus Admin) -->
+  <div id="editItemModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="editItemModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="editItemModalTitle" data-i18n="editItem.title">Edit Item</h2>
+          <p class="modal-subtitle" data-i18n="editItem.subtitle">Search an existing component to update its metadata, locations, or stock quantities.</p>
+        </div>
+        <button type="button" id="closeEditItemModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Step 1: Select Item -->
+        <div id="editSearchStep" class="edit-step">
+          <div class="form-group">
+            <input
+              type="text"
+              id="editSearchInput"
+              autocomplete="off"
+              placeholder="Search Part Number, EPN, or Description..."
+              data-i18n-placeholder="editItem.searchPlaceholder"
+            />
+          </div>
+          <p id="editSearchMeta" class="admin-hint hidden"></p>
+          <div id="editItemList" class="delete-item-list"></div>
+        </div>
+
+        <!-- Step 2: Edit Form -->
+        <form id="editItemForm" class="edit-form hidden">
+          <div class="edit-selected-bar">
+            <span id="editSelectedLabel" class="delete-item-pn"></span>
+            <button type="button" id="editChangeItemBtn" class="link-btn" data-i18n="editItem.changeItemBtn">Change Item</button>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="editPartNumber" data-i18n="addItem.partNumberLabel">Part Number</label>
+              <input type="text" id="editPartNumber" readonly />
+              <small class="edit-field-hint" data-i18n="editItem.partNumberHint">Part Number is locked because it is the document ID.</small>
+            </div>
+            <div class="form-group">
+              <label for="editEngPartNumber" data-i18n="addItem.epnLabel">Engineering P/N (EPN)</label>
+              <input type="text" id="editEngPartNumber" autocomplete="off" placeholder="Optional..." data-i18n-placeholder="addItem.epnPlaceholder" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="editDescription" data-i18n="addItem.descriptionLabel">Description</label>
+            <input type="text" id="editDescription" required autocomplete="off" placeholder="Example: CONN HEADER VERT 40POS 2.54MM" data-i18n-placeholder="addItem.descriptionPlaceholder" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="editUom" data-i18n="addItem.uomLabel">UOM</label>
+              <input type="text" id="editUom" autocomplete="off" placeholder="pcs / Ea" data-i18n-placeholder="addItem.uomPlaceholder" />
+            </div>
+            <div class="form-group">
+              <label for="editMinStock" data-i18n="addItem.minStockLabel">Min Stock</label>
+              <input type="number" id="editMinStock" min="0" value="0" required />
+            </div>
+          </div>
+
+          <div class="csv-section">
+            <div class="add-locations-header">
+              <h3 data-i18n="addItem.locationsTitle">Locations &amp; Initial Stock</h3>
+              <button type="button" id="editAddLocationRowBtn" class="btn-outline btn-sm-compact" data-i18n="addItem.addLocationBtn">+ Add Location</button>
+            </div>
+            <div id="editLocationsList" class="add-locations-list"></div>
+          </div>
+
+          <p id="editItemError" class="login-error hidden" role="alert"></p>
+
+          <div class="modal-footer">
+            <button type="button" id="cancelEditItemBtn" class="btn-outline" data-i18n="modal.cancelBtn">Cancel</button>
+            <button type="submit" id="saveEditItemBtn" class="btn-primary" data-i18n="editItem.saveBtn">Save Changes</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Delete Item (Khusus Admin) -->
+  <div id="deleteItemModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="deleteItemModalTitle">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="deleteItemModalTitle" data-i18n="deleteItem.title">Delete Item</h2>
+          <p class="modal-subtitle" data-i18n="deleteItem.subtitle">Search and permanently remove a component from Firestore inventory.</p>
+        </div>
+        <button type="button" id="closeDeleteItemModalBtn" class="icon-close" aria-label="Close" data-i18n-aria-label="modal.closeAria">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="form-group">
+          <input
+            type="text"
+            id="deleteSearchInput"
+            autocomplete="off"
+            placeholder="Search Part Number, EPN, or Description..."
+            data-i18n-placeholder="deleteItem.searchPlaceholder"
+          />
+        </div>
+
+        <p id="deleteSearchMeta" class="admin-hint hidden"></p>
+        <div id="deleteItemList" class="delete-item-list"></div>
+
+        <div id="deleteConfirmBox" class="csv-danger-box hidden">
+          <div id="deleteLocationsWrap" class="delete-locations-wrap hidden">
+            <div class="delete-locations-header">
+              <span data-i18n="deleteItem.selectLocationsLabel">Select location(s) to delete</span>
+              <button type="button" id="deleteSelectAllLocsBtn" class="link-btn" data-i18n="deleteItem.selectAllLocs">Select All</button>
+            </div>
+            <div id="deleteLocationsList" class="delete-locations-list"></div>
+          </div>
+          <p id="deleteConfirmWarning" class="csv-danger-text"></p>
+          <label class="csv-confirm-check">
+            <input type="checkbox" id="deleteConfirmCheckbox" />
+            <span data-i18n="deleteItem.confirmCheck">I understand this item will be permanently deleted from Firestore.</span>
+          </label>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="cancelDeleteItemBtn" class="btn-outline" data-i18n="modal.cancelBtn">Cancel</button>
+          <button type="button" id="confirmDeleteItemBtn" class="btn-danger" disabled data-i18n="deleteItem.deleteBtn">Delete Item</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dialog Konfirmasi Tambah Lokasi Baru (Create New Item) -->
+  <div id="addLocationConfirmModal" class="modal-backdrop modal-backdrop-top hidden" role="dialog" aria-modal="true" aria-labelledby="addLocConfirmTitle">
+    <div class="modal-card modal-card-compact">
+      <div class="modal-header csv-result-header">
+        <h2 id="addLocConfirmTitle" data-i18n="addItem.confirmAddLocTitle">Item Already Exists</h2>
+      </div>
+      <div class="modal-body">
+        <p id="addLocConfirmMessage" class="csv-result-message"></p>
+        <div id="addLocConfirmDetails" class="add-loc-confirm-details"></div>
+        <div class="modal-footer">
+          <button type="button" id="addLocCancelBtn" class="btn-outline" data-i18n="modal.cancelBtn">Cancel</button>
+          <button type="button" id="addLocConfirmBtn" class="btn-primary" data-i18n="addItem.confirmAddLocBtn">Add New Location</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notifikasi Toast -->
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script type="module" src="script.js"></script>
 </body>
 </html>

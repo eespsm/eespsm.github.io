@@ -1,0 +1,718 @@
+part_number,eng_part_number,description,location,qty,uom,min_stock
+200348,705430003,conn header 4pos .100 vert gold,R1-A1,74,Ea,0
+203034,705430004,conn header 5pos .100 vert gold,R1-B1,62,Ea,0
+205059,70543-0005*,conn header 6pos .100 vert gold,R1-C1,1,Ea,0
+200346,705430001,conn header 2pos .100 vert gold,R1-D1,14,Ea,0
+200347,705430002,conn header 3pos .100 vert gold,R1-D1,1,Ea,0
+200350,70543-0007,conn header 8pos .100 vert gold,R1-E1,67,Ea,0
+203035,70543-0015,conn header 16 pos .100 gold,R1-A2,5,Ea,0
+203036,70553-0001,conn header 2pos .100 r/a gold,R1-A2,18,Ea,0
+203037,70553-0002,conn header 3pos .100 r/a gold,R1-A2,0,Ea,0
+200352,70553-0003,conn header 4pos .100 r/a gold,R1-B2,53,Ea,0
+203038,70553-0004,conn header 5pos .100 r/a gold,R1-C2,7,Ea,0
+203039,70553-0005,conn header 6pos .100 r/a gold,R1-C2,21,Ea,0
+210508,70543-0006,conn header 7pos .100 vert gold,R1-C2,17,Ea,0
+203041,70553-0007,conn header 8pos .100 r/a gold,R1-D2,20,Ea,0
+205060,b2p-vh(lf)(sn),conn header vh top 2pos 3.96mm,R1-D2,4,Ea,0
+226397,b5p-vh-red(lf)(sn),conn header vert 5pos 3.96mm (red),R1-D2,0,Ea,0
+200353,705530015,conn header 16pos .100 r/a gold,R1-E2,29,Ea,0
+211043,70280-0458,conn. hdr dual 100ps .100 srt au (1 ea = 100 pin),R1-A3,1000,Ea,0
+203049,  ,shrouded header 26 pos straight,R1-B3,19,Ea,0
+226391,70080670,ac power entry modules snap-in .187 qc nema,R1-B3,8,Ea,0
+201072,b3p-vh(lf)(sn),conn header vh top 3pos 3.96mm,R1-C3,0,Ea,0
+203044,n2510-6002-rb,conn header 10 pos strght gold,R1-D3,53,Ea,0
+201073,b5p-vh(lf)(sn),conn header vh top 5pos 3.96mm,R1-E3,0,Ea,0
+203051,b6p-vh(lf)(sn),conn header vh top 6pos 3.96mm,R1-E3,3,Ea,0
+203052,b2ps-vh(lf)(sn),conn header vh side 2pos 3.96mm,R1-E3,3,Ea,0
+216251,b6ps-vh(lf)(sn),conn header vh side 6pos 3.96mm,R1-A4,7,Ea,0
+201038,6-104074-1,conn header 12pos .050 inch r/a 30au,R1-A4,0,Ea,0
+200355,6-104074-0,conn header 8pos .050 inch r/a 30au,R1-A4,38,Ea,0
+201065,5-104074-4,conn header 20pos .050 inch r/a 30au,"R1-B4, C4",61,Ea,0
+200356,5-104074-1,conn header 10pos .050 inch r/a 30au,R1-D4,13,Ea,0
+201039_A,6-104071-0,conn header 8pos .050 vert gold,R1-D4,4,Ea,0
+203027,5-104071-1,conn header 10pos .050 vert gold,R1-D4,19,Ea,0
+203033,5-104071-4,conn header vert .050 20pos 30au,R1-E4,3,Ea,0
+246492,ftsh-105-01-l-d-k,conn header vert 10pos 1.27mm,R1-E4,0,Ea,0
+226823,5-104069-1,"20 positions header, shrouded connector 0.050"" (1.27mm) through hole, right angle gold",R1-E4,9,Ea,0
+200344,ssm-114-l-dv,conn female 28pos dl .1 inch tin smd surface mount socket strip,R1-A5,2,Ea,0
+200345,nptc132kfms-rc,conn female 26pos dl .1 inch tin smd,R1-A5,2,Ea,0
+203031,lppb061nfsc-rc,"conn header .050"" 6pos smd gold",R1-A5,124,Ea,0
+203287,4301.1401,kea fuse drawer 2p 10a,R1-B5,4,Ea,0
+240805,pppc202lfbn-rc,"conn header fmal 40ps.1"" dl gold",R1-B5,1,Ea,0
+244561,m20-7810845,conn rcpt 16pos 0.1 gold smd,R1-B5,9,Ea,0
+246501,hle-120-02-g-dv-be,conn rcpt 40pos 0.1 gold smd,R1-C5,1,Ea,0
+246350,b8b-xh-a(lf)(sn),conn header vert 8pos 2.5mm,R1-C5,10,Ea,0
+216204,1734530-3 / 2311763-1,conn hd d-sub rcpt r/a 15pos,R1-C5,0,Ea,0
+226995,171-009-203l001,conn db9 pnl mnt,R1-D5,2,Ea,0
+203058,896-43-004-00-000000,conn rcpt usb2.0 typea 4p smd ra,R1-D5,2,Ea,0
+203059,292304-1,conn usb recept r/a type b 4pos,R1-D5,1,Ea,0
+203310,690-004-660-023,conn usb jack type b vert str,R1-E5,3,Ea,0
+210910,9-146280-0,conn header vert 40pos 2.54mm,"R1-E5, E6",840,Ea,0
+227063,1792863,"2 position wire to board terminal block horizontal with board 0.197"" (5.00mm) through hole
+
+http://www.digikey.com/product-detail/en/phoenix-contact/1792863/277-2518-nd/3439893",R1-E5,6,Ea,0
+203208,0239003.hxp,fuse 250v ul slo-blo 5x20mm 3a,R1-A6,3,Ea,0
+204995,bk/s505-4-r,fuse 4a 250v t-lag cerm s505,R1-A6,5,Ea,0
+208888,nrpn062mams-rc,conn header smd 12pos 2mm,R1-A6,25,Ea,0
+242871,13-8,conn ring circ 10-12awg #8 crimp,R1-B6,18,Ea,0
+270333,pppc042lfbn-rc,conn hdr 8pos 0.1 gold pcb,R1-B6,36,Ea,0
+270334,pppc082lfbn-rc,conn hdr 16pos 0.1 gold pcb,R1-B6,35,Ea,0
+211073,31.8211,fuse blok cartridge 500v 10a pcb,R1-C6,16,Ea,0
+208887,nppn062gfnp-rc,conn recept 2mm dual smd 12pos,R1-D6,9,Ea,0
+208984,nppn102gfnp-rc,conn recept 2mm dual smd 20pos,R1-D6,70,Ea,0
+225871,n3627-6302rb,conn header vert 24pos 2.54mm,R1-D6,2,Ea,0
+246618,mtmm-110-07-g-d-300,headers & wire housings 2.00 mm variable post height terminal strip,R2-A1,21,Ea,0
+200372,eee-hd1v101ap,cap alum 100uf 35v 20% hd smd,R2-A1,43,Ea,0
+203112,70258364,cap alum 560uf 25v 20% smd,R2-A1,14,Ea,0
+243418,eee-fk1v680xp,cap alum 68uf 20% 35v smd,R2-B1,63,Ea,0
+203090,4590r-104k,inductor high current 100.0uh,R2-B1,8,Ea,0
+209721,thb6064ah,stepper motor driver ic thb6064ah chips,R2-B1,2,Ea,0
+227586,chp-041tb,switch piano dip spst 100ma 6v,R2-C1,0,Ea,0
+211006,7447709101,inductor power 100uh 2.5a smd,R2-C1,29,Ea,0
+211007,7447709100,fixed ind 10uh 7.1a 21 mohm smd,R2-C1,18,Ea,0
+246223,7447709330,fixed ind 33uh 4.2a 45 mohm smd,R2-D1,13,Ea,0
+204818,dr74-220-r,inductor shield pwr 22uh smd,R2-D1,11,Ea,0
+246122,744311220,l7x7_2.2uh 9a,R2-D1,0,Ea,0
+270214,45224c,fixed ind 220uh 500ma 1.55ohm sm,R2-E1,3,Ea,0
+270210,744711015,fixed ind 10uh 15a 5.7 mohm th,R2-E1,4,Ea,0
+270897A,7447709150,fixed ind 15uh 6.5a 26 mohm smd,R2-E1,6,Ea,0
+203108,eee-1ja101p,cap alum 100uf 63v 20% smd,R2-A2,103,Ea,0
+247107,emva630ara331mkg5s,cap alum 330uf 20% 63v smd,R2-B2,7,Ea,0
+202428,25svpf330m,aluminum organic polymer capacitors 25volts 330uf esr 14mohm,R2-B2,15,Ea,0
+200373,eev-tg1j331m ; eev-fk1k331m,cap alum 330uf 63v 20% smd,R2-B2,9,Ea,0
+203111_A,eee-fk1v331p,cap alum 330uf 35v 20% smd,R2-C2,10,Ea,0
+203113,eev-fk1h102m ; 865060663015,cap alum 1000uf 50v 20% smd,R2-D2,23,Ea,0
+245739,219-4mstr,switch slide dip spst 100ma 20v,R2-E2,15,Ea,0
+211111,4590r-334k,inductor high current 330.0uh,R2-E2,4,Ea,0
+211094,"hoa0875-n51, opb365n55",sensor phototrans out slotted,R2-E2,2,Ea,0
+203169,st5etx502,pot 5.0k ohm 6mm cermet side smd,R2-A3,3,Ea,0
+226110,st5etw502,trimmer 5k ohm 0.25w smd,R2-A3,0,Ea,0
+244636,365-1017-nd,sens opto slot 3.94mm trans thru,R2-A3,1,Ea,0
+203271,6-104071-1,conn header .050 12pos vert,R2-B3,10,Ea,0
+208996,5-104071-8,conn header vert .050 6pos 30au,R2-B3,12,Ea,0
+216682,mp915-5.00-1%,res 5 ohm 15w 1% to126,R2-B3,2,Ea,0
+203086,pt5102a,reg 12v/1a 3p-sip int swit hrz,R2-C3,13,Ea,0
+210503_A,1734290-1,conn rcpt 6pos vert dip pcb tin,R2-C3,8,Ea,0
+242946,6-104068-1,conn header vert .050 24pos 30au,R2-D3,14,Ea,0
+243012,b07b-pask-1(lf)(sn),conn header vert 7pos 2mm,R2-D3,4,Ea,0
+227062,u.fl-lp-066j1-a-(35),"cable assembly coaxial u.fl to cable female to cable 1.32mm od coaxial cable 1.375"" (35mm)
+
+http://www.digikey.com/product-detail/en/hirose-electric-co-ltd/u.fl-lp-066j1-a-(35)/h125222-nd/4307463",R2-D3,10,Ea,0
+228213,y30427501,shroud rear term blk for 3120-f,R2-E3,3,Ea,0
+209726,60b334c,ind 330uh 4.0a power core smd,R2-A4,8,Ea,0
+202386,tps2066cdgn,ic curr-limit pwr-dist sw 8msop,R2-B4,2,Ea,0
+228395,foxslf/080-20,crystal 8.0000mhz 20pf t/h,R2-B4,1,Ea,0
+227896,srf0703a-151m,induct array 2 coil 150uh smd,R2-B4,1,Ea,0
+229853,c0805x680j5gac7800,68.0pf 50.0v,R2-C4,36,Ea,0
+910619,cl10c1r8bb8nnnc,cap cer 1.8pf 50v np0 0603,R2-C4,25,Ea,0
+910620,sbr2u30p1-7,diode sbr 30v 2a powerdi123,R2-C4,20,Ea,0
+246131,tplh-2r7/75wr18x40,super_cap_75f 2.7v,"R2-D4, E4",12,Ea,0
+211196,5021,test point pc low pro w/out base,R2-A5,166,Ea,0
+204630,cmf50316r00fheb,res 316 ohm 1/4w 1% axial,R2-A5,3,Ea,0
+209638,lt1175cst-5#pbf,ic ldo reg neg 5v 500ma sot223-3,R2-A5,2,Ea,0
+203311,3223w-1-503e,trimmer 50k ohm 0.125w smd,R2-B5,9,Ea,0
+211187,rc0603fr-0747kl,res 47.0k ohm 1/10w 1% 0603 smd,R2-B5,0,Ea,0
+245552,cl10c390jb8nnnc,cap cer 39pf 50v c0g/np0 0603,R2-B5,0,Ea,0
+209639,lt1129cst-5#pbf,ic ldo reg w/sd 5v sot223-3,R2-C5,0,Ea,0
+796777A,tlc277cd,ic cmos 2 circuit 8soic,R2-C5,11,Ea,0
+245029,1edn7512bxtsa1,ic gate dvr low side 1ch sot23-5,R2-C5,5,Ea,0
+204821,c0603c103k5ractu,cap cer 10000pf 50v 10% x7r 0603,R2-D5,158,Ea,0
+204824,c0603c104k5ractu,cap cer 0.1uf 50v 10% x7r 0603,R2-D5,104,Ea,0
+244568,ec2-5nu,relay gen purpose dpdt 2a 5vdc,R2-E5,1,Ea,0
+241097,ltv-356t*,"optoisolator 3.75kv trans 4-sop (don""t use)",R2-E5,7,Ea,0
+270217,rz03-1c4-d005,relay gen purpose spdt 16a 5v,R2-E5,2,Ea,0
+793626A,ss3h10he3_b/h,diode schottky 100v 3a do214ab,R2-A6,3,Ea,0
+910648,pat0603e4000bst1,thin film resistors - smd 150mw 400ohm 0.1% 25ppm 0603,R2-A6,17,Ea,0
+920117,fc0603e50r0btbst1,res 50 ohm 125mw .1% 0603 smd,R2-A6,19,Ea,0
+226725,ds1100lz-75+*,ic delay line 5tap 75ns 8soic,R2-B6,5,Ea,0
+203107,emza250ada330me61g,cap alum 33uf 25v 20% smd,R2-B6,1,Ea,0
+246497,krl1220e-m-r010-f-t5,res 0.01 ohm 1% 1/2w 0805,R2-B6,0,Ea,0
+204291,mc74hc1g08dtt1g,gates (and / nand / or / nor) 2-6v single 2-input and,R2-C6,20,Ea,0
+204277,foxsdlf/041,crystal 4.194304 mhz 12pf smd,R2-C6,1,Ea,0
+203082,hcm496.000mabj-ut ; hcm496000000abjt,"crystal, 6mhz, 18pf, smd",R2-C6,1,Ea,0
+246533,173010578,"fixed step down regulator module, 8-28vin / 5.0vout / 1.0a, sip-3",R3-A1,19,Ea,0
+270223,irf540npbf,mosfet n-ch 100v 33a to-220ab,R3-A1,0,Ea,0
+243013,1056,36-1056-nd holder batt coin 1220 12.5mm smd,R3-A1,17,Ea,0
+241067,s1nbc60-7062,bridge rectifiers 1.5 amp 600 volt,R3-B1,5,Ea,0
+202473,smaz5v1-tp,diode zener 1w 5.1v sma,R3-B1,13,Ea,0
+244570,lm7321mfx/nopb,ic opamp gp 20mhz rro sot23-5,R3-B1,0,Ea,0
+226828,c0805c223k1racauto,"0.022╡f ▒10% 100v x7r ceramic capacitor -55░c ~ 125░c surface mount, mlcc 0805 (2012 metric) 0.079"" l x 0.049"" w (2.00mm x 1.25mm)",R3-C1,0,Ea,0
+240938,erj-3ekf1403v,res smd 140k ohm 1% 1/10w 0603,R3-C1,2,Ea,0
+244381,117342485,conn fpc vert 15pos 1.00mm smd,R3-C1,1,Ea,0
+226358,rl1210fr-070r2l,res smd 0.2 ohm 1% 1/2w 1210,R3-D1,6,Ea,0
+246120,c3216x5r1a107m160ac,c1206_c_100uf 10v,R3-D1,21,Ea,0
+000609A,rt9742ggj5,ic pwr swtch n-chan 1:1 tsot23-5,R3-D1,0,Ea,0
+226356,hcma0703-330-r,fixed ind 33uh 1.8a 242 mohm smd,R3-E1,2,Ea,0
+226824,c2012x7s2a105k125ae,"tdk  c2012x7s2a105k125ab  smd multilayer ceramic capacitor, c series, 1 ╡f, ▒ 10%, x7s, 100 v, 0805 [2012 metric]",R3-E1,7,Ea,0
+246128,rc0603fr-07232kl,r0603_232k,R3-E1,0,Ea,0
+225681,b04b-pask(lf)(sn),conn header pa 4pos top 2mm tin,R3-A2,11,Ea,0
+229859,625l3c040m00000,osc xo 40.000mhz,R3-A2,4,Ea,0
+245556,erj-6enf1132v,res smd 11.3k ohm 1% 1/8w 0805,R3-A2,0,Ea,0
+203087,11dq06 ; sb160-e3/54,"diode, schottky rectifier; do-240al; 1.1a if; 0.53v; 150a ifrm; 1.0a iar; 81c/w",R3-B2,17,Ea,0
+210993,ep2c5t144c8n,ic cyclone ii fpga 5k 144-tqfp,R3-B2,1,Ea,0
+208749_A,tsw-107-17-g-s,7pos sil extended pin header,R3-B2,0,Ea,0
+228296,erj-3ekf1152v,"res smd 11.5k ohm 1% 1/10w 0603 11.5k ohm ±1% 0.1w, 1/10w chip resistor 0603 (1608 metric) automotive ’c-q200 thick film",R3-C2,0,Ea,0
+260548,831019966,xtal osc xo 12.0000mhz cmos smd,R3-C2,6,Ea,0
+249531,erj-3ekf3603v,res smd 360k ohm 1% 1/10w 0603,R3-C2,2,Ea,0
+246042,irl40b209,mosfet n-ch 40v 195a,R3-D2,4,Ea,0
+244571,zxgd3003e6ta,ic gate drvr igbt/mosfet sot23-6,R3-D2,25,Ea,0
+216242,abm3-24.000mhz-b2-t,crystal 24mhz 18pf smd,R3-D2,1,Ea,0
+226788,06031a470jat2a,multilayer ceramic capacitors mlcc - smd/smt100volts 47pf 5% c0g,R3-E2,0,Ea,0
+245555,erj-6enf6342v,res smd 63.4k ohm 1% 1/8w 0805,R3-E2,0,Ea,0
+246127,rc0603fr-07226kl,r0603_226k,R3-E2,1,Ea,0
+225999,ic-tw2 qfn24 4x4,progr. sin/cos interpolation ic (x1 to x256),R3-A3,0,Ea,0
+246489,p78e12-1000,"dc-dc non-isolated, 1.0 a, 8 36",R3-A3,11,Ea,0
+270711A,prpc004daan-rc,conn header vert 8pos 2.54mm,R3-A3,9,Ea,0
+226206,mpx4250d,sensor diff press 36.3psi max mpx4250d,R3-B3,2,Ea,0
+227368,fdc1004dgsr,ic proximity 4ch 10vssop,R3-B3,2,Ea,0
+792356A,ldc1614rghr,ic ind to dgt conv 28bit 16wqfn,R3-B3,2,Ea,0
+209729,mpxv7002gc6u,sensor pressure 8sop axial port,R3-C3,1,Ea,0
+246611,1n4148w-tp,diode gen purp 100v 150ma sod123,R3-C3,0,Ea,0
+270302,ee-sx493,sensor optical 2mm pcb mount,R3-C3,4,Ea,0
+249287,ipb017n10n5lfatma1,mosfet n-ch 100v 180a to263-7,R3-D3,0,Ea,0
+211010,mpxv4115vc6u,sensor vac press -16.68psi max mpxv4115vc6u,R3-D3,2,Ea,0
+225659,b02b-pask(lf)(sn),conn header pa 2pos top 2mm tin,R3-D3,0,Ea,0
+225680,b03b-pask(lf)(sn),conn header pa 3pos top 2mm tin,R3-E3,0,Ea,0
+241180,crcw2010100kjnefhp,res smd 100k ohm 5% 1w 2010,R3-E3,33,Ea,0
+246348,fh12s-40s-0.5sh(55),conn ffc bottom 40pos 0.50mm r/a (hirose),R3-E3,4,Ea,0
+244562,prpc008daan-rc,conn header vert 16pos 2.54mm,R3-A4,11,Ea,0
+246121,eee-ft1v681up,elco_10mm_680uf_35v,R3-A4,2,Ea,0
+246138,705430009,conn header vert 10pos 2.54mm,R3-A4,2,Ea,0
+203040,70553-0006,conn header 7pos .100 r/a gold,R3-B4,14,Ea,0
+226835,s03b-pask-2(lf)(sn),conn header r/a 3pos 2mm,R3-B4,7,Ea,0
+246349,40flz-rsm2-r-tb(lf)(sn),conn ffc bottom 40pos 0.50mm r/a (jst),R3-B4,2,Ea,0
+225948,pd-40s,conn pwr din 4pos female shield,R3-C4,5,Ea,0
+229852,74476624,470 uh,R3-C4,4,Ea,0
+910684,74479773210*,fixed inductors we-pmi 1uh 180 ohms 800-1200ma loprofile,R3-C4,50,Ea,0
+241019,rc0603fr-0710rl,res smd 10 ohm 1% 1/10w 0603,R3-D4,0,Ea,0
+203073,lm2576hvs-5.0/nopb,"ic reg simple switcher to-263-5, dc/dc converter ic",R3-D4,16,Ea,0
+203074,lm2576hvs-12/nopb,switching regulator-12v smd - lm2576hvs-12,R3-D4,16,Ea,0
+203077,lm2576hvs-adj/nopb,ic reg simple switcher to-263-5,R3-E4,18,Ea,0
+203295,cd74hct573m96,ic oct latch transp 3/st 20-soic,R3-E4,24,Ea,0
+203297,mic5801ywm,ic pwr driver bipolar 1:1 24soic,R3-E4,9,Ea,0
+245134,stm32f405rgt6 stm32 f4 f405 rgt6 omnibus airbot matek fc replacement,stm32f405rgt6 stm32 f4 f405 rgt6 omnibus airbot matek fc replacement,R3-A5,1,Ea,0
+209719,sn74ls273dwr,ic oct edg-trg d-type f-f 20soic,R3-A5,12,Ea,0
+226643,tps74801rgwt,ic reg ldo adj 1.5a 20vqfn,R3-A5,9,Ea,0
+209774,tms320f28335pgfa,ic dsc 176-lqfp,R3-B5,1,Ea,0
+210950,wsl2010r5000fea,res .50 ohm 1/2w 1% 2010 smd,R3-B5,6,Ea,0
+246126,rc0603fr-071m2l,r0603_1.2 m,R3-B5,0,Ea,0
+208854,lt1086cm-3.3#pbf,ic reg ldo 3.3v 1.5a d2pak,R3-C5,4,Ea,0
+260649,psmn4r8-100bsej,mosfet n-ch 100v d2pak,R3-C5,4,Ea,0
+910379,lt1764aeq-3.3#pbf,ic reg ldo 3.3v 3a ddpak-5,R3-C5,3,Ea,0
+203091,4590r-684k,inductor high current 680.0uh,R3-D5,2,Ea,0
+270215,1933189,term block hdr 2pos vert 5mm,R3-D5,6,Ea,0
+270216,1805517,term block plug 2pos 90deg 5mm,R3-D5,20,Ea,0
+204829,c1608x7r1c105k080ac,cap cer 1uf 16v 10% x7r 0603,R3-E5,276,Ea,0
+204842,crcw060310k0fkea,res 10.0k ohm 1/10w 1% 0603 smd,R3-E5,36,Ea,0
+796941A,erj-p06j121v,res smd 120 ohm 5% 1/2w 0805,R3-E5,94,Ea,0
+204822,c1608x7r1e333k/06033c333kat2a,cap cer 0.033uf 25v 10% x7r 0603,R3-A6,100,Ea,0
+204838,erj-3ekf4991v,res 4.99k ohm 1/10w 1% 0603 smd,R3-A6,209,Ea,0
+246235,rc0603fr-076k65l,r0603_6k65,R3-A6,17,Ea,0
+200360,c0805c104k5ractu,cap cer 0.1uf 50v 10% x7r 0805,R3-B6,76,Ea,0
+200378,c1210c105k5ractu,cap cer 1uf 50v 10% x7r 1210,R3-B6,32,Ea,0
+203105,t491a106k016at,cap tant 10uf 16v 10% 1206,R3-B6,100,Ea,0
+209723,c2012x7r2a104k125aa,cap cer 0.1uf 100v 10% x7r 0805,R3-C6,288,Ea,0
+211004,t491x157k020at,cap tant 150uf 20v 10% 2917,R3-C6,6,Ea,0
+211022,tajd106k025rnj,cap tant 10uf 25v 10% 2917,R3-C6,1,Ea,0
+910621,25svpf330m*,cap alum 330uf 25v 20% smd,R3-D6,1,Ea,0
+204273,t491d157k016at,cap tant 150uf 16v 10% 2917,R3-D6,43,Ea,0
+211020,eee-1va221up,cap alum 220uf 35v 20% smd,R3-D6,4,Ea,0
+211090,erj6enf2701v,res 2.7k ohm 1/8w 1% 0805 smd,R3-E6,8,Ea,0
+228556,erj-14yj132u,res smd 1.3k ohm 5% 1/2w 1210,R3-E6,23,Ea,0
+211120,esr18ezpj621,res 620 ohm 1/3w 5% 1206 smd,R3-E6,14,Ea,0
+226045,782-tsop4838,infrared receivers 4.5-5.5v 38khz,R4-A1,17,Ea,0
+226193,bpw41n,photodiode pin flat side view,R4-A1,9,Ea,0
+243026,ntcle100e3103jb0,thermistor ntc 10kohm 3977k bead,R4-A1,48,Ea,0
+203428,crcw2010130rjnef,res 130 ohm 3/4w 5% 2010 smd,R4-B1,5,Ea,0
+206284,pmr50hzpfu10l0,current sense resistors - smd 1w .010 1% 100ppm,R4-B1,6,Ea,0
+246971,,resistor 1.1k 1/6w  (1 pack = 10 ea),R4-B1,11,Ea,0
+226046,vsmb1940x01,emitter ir 940nm 100ma 0805,R4-C1,20,Ea,0
+226047,,infrared emitters ir 940nm 120 deg water clr 1.2 mw/sr,R4-C1,25,Ea,0
+243090,apt2012f3c,standard leds - smd wl-smcw smdmono tpvw waterclr 0805 blue,R4-C1,9,Ea,0
+244294,ads1231idr,ic adc 24bit srl 10/80sps 16soic,R4-D1,4,Ea,0
+270896A,si7465dp-t1-ge3,powerpak so-8 mosfet rohs,R4-D1,17,Ea,0
+226219,temd7100x01,photodiode pin 950nm 0805,R4-D1,1,Ea,0
+225848,511-vl6180xv0nr/1,proximity sensors photonic sensors 511-vl6180xv0nr/1,R4-E1,9,Ea,0
+244369_A,"pmeg4030er,115",diode schottky 40v 3a sod123w,R4-E1,14,Ea,0
+244565,abs07-120-32.768khz-t,crystal 32.7680khz 6pf smd,R4-E1,4,Ea,0
+203088,mbrs360t3g,diode schottky 60v 3a smc,R4-A2,62,Ea,0
+208752,v12p12-m3/86a,diode schottky 120v 12a to277a,R4-A2,8,Ea,0
+229873,mbr0520l-tp,diode schottky 20v 500ma surface mount sod-123,R4-A2,0,Ea,0
+204272,lm22677tje-adj/nopb,"ic reg switch buc 5a adj to263-7-lm22677, switching regulator ic",R4-B2,2,Ea,0
+227061,u.fl-r-smt-1(10)*,"u.fl, ultra miniature coaxial connector receptacle, male pin 50 ohm surface mount solder
+
+http://www.digikey.com/product-search/en?keywords=h11891ct-nd",R4-B2,10,Ea,0
+910457,drv8825pwp,stepper motor driver 28-pin htssop ep t/r,R4-B2,7,Ea,0
+211170,acm2012-900-2p-t002,choke comm mode 90 ohm .4a smd,R4-C2,11,Ea,0
+216681,ihlp2020czer1r5m11,fixed ind 1.5uh 7.5a 18.5 mohm,R4-C2,0,Ea,0
+204294,3266w-1-501lf,trimmer 500 ohm 0.25w pc pin,R4-C2,7,Ea,0
+229899,nxrt15xh103fa1b040,ntc thermistor 10k ohm 1% bead,R4-D2,12,Ea,0
+243091,rpr-220,"optical switches, reflective, phototransistor output photo sensor distance 6mm",R4-D2,17,Ea,0
+203312,3223w-1-104e,trimmer 100k ohm 0.125w smd,R4-D2,7,Ea,0
+208721,moc3020s,optocoupler triac out 400v 6smd,R4-E2,2,Ea,0
+216253,b32672l1333j000,cap film 0.033uf 1.6kvdc radial,R4-E2,1,Ea,0
+226124,7447709681,fixed ind 680uh 1.1a 825 mohm,R4-E2,12,Ea,0
+227214,at88sc6416crf-mr1,rfid tag read/write 64kb (user) memory 13.56mhz iso 14443 inlay,R4-A3,4,Ea,0
+910570,irfi4110gpbf,"n ch power mosfet, hexfet, 100v, 72a, to-220ab",R4-A3,19,Ea,0
+227059,smakn dht22,smakn® dht22 am2302 digital temperature and humidity measurement sensor  https://www.amazon.com/smakn%c2%’-digital-temperature-humidity-measurement/dp/b00mibrfti,R4-A3,1,Ea,0
+270898A,mbrb2060ctg,diode array schottky 60v d2pak,R4-B3,7,Ea,0
+260160,3220-10-0100-00,conn header vert 10pos 1.27mm,R4-B3,0,Ea,0
+226473,450301014042,switch slide spdt 500ma 12v,R4-B3,0,Ea,0
+228147,lmz14202htz/nopb,ic buck sync adj 2a to-pmod-7,R4-C3,2,Ea,0
+227215,rf-hdt-dvbb-n2,rfid tag r/w 13.56mhz encap,R4-C3,3,Ea,0
+245216,cr1220 panasonic battery,"battery, cr1220, 3vm lithium, coin, panasonic","R4, R5-C3, A6",23,Ea,0
+209618,n2524-6002-rb,conn header 24 pos strght gold,R4-D3,14,Ea,0
+216677,b10b-pask-1(lf)(sn),conn header pa 10pos top w/boss,R4-D3,2,Ea,0
+208046,lm35dz/nopb,ic sensor prec cent temp to92-3 - lm35,R4-D3,11,Ea,0
+226423,hr25-7tr-8s(73),conn recept 8pos fmale panel mt,R4-E3,0,Ea,0
+226195,mwseb-2-01a-rt,"wire saddle micro w/base .24""",R4-E3,1,Ea,0
+203060,881545-2,jumper 2 pos,R4-E3,14,Ea,0
+209629,taja225k025rnj,cap tant 2.2uf 25v 10% 1206,R4-A4,7,Ea,0
+204896,34.3127,fst 5x20 fuse 10a t,R4-A4,29,Ea,0
+226123,b08b-pask-1(lf)(sn),conn header pa 8pos top w/boss,R4-A4,13,Ea,0
+227132,6-104069-2,conn header r/a 24pos 1.27mm,R4-B4,0,Ea,0
+226795,erj-3ekf1963v,thick film resistors - smd 0603 196kohms 1% aec-q200,R4-B4,0,Ea,0
+210504,73725-0110blf,conn rcpt usb type a flag pcb,R4-B4,4,Ea,0
+203147,crcw08053k30fkea,res 3.30k ohm 1/8w 1% 0805 smd,R4-C4,0,Ea,0
+209736,ue27ae54100,conn rcpt usb type a vert gold,R4-C4,2,Ea,0
+208853,27mmp005,"microplastic locking spacer, 5mm mini post",R4-C4,16,Ea,0
+201104,lm613iwm/nopb,ic comp/ref/opamp dual 16soic,R4-D4,7,Ea,0
+244284,bm03b-pass-1-tft(lf)(sn),conn header smd 3pos 2mm,R4-D4,12,Ea,0
+228559,501r15n101jv4t,cap cer 100pf 500v c0g/np0 0805,R4-D4,4,Ea,0
+910616,c0603c109b5gactu,multilayer ceramic capacitors mlcc - smd/smt 50volts 1.0pf c0g 0.1%,R4-E4,26,Ea,0
+228295,rc0603fr-0760k4l,"res smd 60.4k ohm 1% 1/10w 0603 60.4k ohm ±1% 0.1w, 1/10w chip resistor 0603 (1608 metric) moisture resistant thick film",R4-E4,0,Ea,0
+226794,rc0603fr-0734kl,thick film resistors - smd 34k ohm 1%,R4-E4,0,Ea,0
+799477A,2301826-2,"9 position d-sub plug, male pins connector",R4-A5,26,Ea,0
+203061,171-009-213r911,conn db9 female dip sld nickel,R4-B5,2,Ea,0
+246801,sish434dn-t1-ge3,mosfet sish434dn-t1-ge3 40 volt 17.6a,R4-C5,8,Ea,0
+229512,erj-3ekf3303v,chip resistor 0603 (1608 metric) automotive aec-q200 thick film,R4-C5,43,Ea,0
+225682,b05b-pask(lf)(sn),conn header pa 5pos top 2mm tin,R4-C5,5,Ea,0
+809206A,crcw0603120rfkeahp,res smd 120 ohm 1% 1/3w 0603,R4-D5,108,Ea,0
+805170A,ipp052n08n5aksa1,mosfet n-ch 80v 80a to220-3,R4-D5,27,Ea,0
+801694A,tc622vat,thermostat prog act high to220-5,R4-D5,14,Ea,0
+260334,sphwhtl3d50ce4rtqf,"led lighting lh351c white, cool 5000k 2.92v 700ma 128° 1414 (3535 metric)",R4-E5,24,Ea,0
+798148A,dt1140-04lp-7,4 channel low capacitance tvs diode array,R4-E5,1,Ea,0
+802127A,arjm11d7-502-ab-ew2,"1 port rj45through hole 10/100/1000 base-t, automdix",R4-E5,2,Ea,0
+805668A,10118194-0001lf,usb connectors 5p micro usb type b rcpt w/ rear pegs,R4-A6,2,Ea,0
+260335,l1v2-4070000000000,"led lighting luxeon v2 white, neutral 4000k 2.83v 700ma 120° 1414 (3535 metric)",R4-A6,16,Ea,0
+802941A,7-1123724-3,conn header vert 5pos 3.96mm,R4-A6,14,Ea,0
+203151,crcw08055k60fkea,res 5.60k ohm 1/8w 1% 0805 smd,R4-B6,4,Ea,0
+798136A,1735265-8,"1mm pitch, ra con 8 pos, bottom side",R4-B6,2,Ea,0
+805930A,173011235,dc-dc step down regulator 12v,R4-B6,1,Ea,0
+251961,df40hc(3.0)-100ds-0.4v(51,board to board & mezzanine connectors 100p 2r 3mm recpt smt vert 0.4mm pitch,R4-C6,0,Ea,0
+803385A,ina2181a2idgst,ic curr sense 2 circuit 10vssop,R4-C6,36,Ea,0
+203318,asdxacx015paaa5,sensor amp 15psi abs .5-4.5 out,R4-C6,2,Ea,0
+806958A,n2520-6002-rb,conn header vert 20pos 2row 2.54mm,R4-D6,0,Ea,0
+802987A,d1213a-02sr-7,tvs diode 3.3vwm 10vc sot143,R4-D6,21,Ea,0
+203319_A,asdxavx100pgaa5,sensor 100 psi gauge 5v,R4-D6,2,Ea,0
+803706A,smbj12a-13-f,tvs diode 12vwm 19.9vc smb,R4-E6,71,Ea,0
+240840,760390014,transformer 475uh smd,R4-E6,17,Ea,0
+210336,crcw060315r0fkeac,thick film resistors - smd 1/10watt 15ohms 1% commercial use,R4-E6,114,Ea,0
+802769A,crcw060310r0fkeahp,res smd 10 ohm 1% 1/3w 0603,R5-A1,18,Ea,0
+802771A,pjgblc12c_r1_00001,"sod-323, tvs/esd",R5-A1,126,Ea,0
+802767A,fbmj1608hs280ntr,ferrite bead 28 ohm 0603 1ln,R5-A1,19,Ea,0
+802260A,drv8770rger,100-v brushed dc gate driver,R5-B1,11,Ea,0
+802259A,dmht6016lfj-13,mosfet 4 n-ch 14.8a vdfn5045-12,R5-B1,10,Ea,0
+228148,si2319cds-t1-ge3,mosfet p-ch 40v 4.4a sot-23,R5-B1,0,Ea,0
+795134A,pppc092lfbn-rc,conn hdr 18pos 0.1 gold pcb,R5-C1,5,Ea,0
+807134A,ltv-816s-ta1,optoisolator transistor output 5000vrms 1 channel 4-smd,R5-C1,18,Ea,0
+805494A,tlr2attd10l0f,"10 mohms ±1% 1w chip resistor 0805 (2012 metric) automotive aec-q200, current sense metal element",R5-C1,13,Ea,0
+200382,mc7805cdtrkg,general purpose 5v 1a postive - lm7805,R5-D1,12,Ea,0
+216239,mcr03ertf8871,res 8.87k ohm 1/10w 1% 0603 smd,R5-E1,0,Ea,0
+805878A,ap3012ktr-g1,ic reg boost adj 500ma sot23-5,R5-E1,5,Ea,0
+228206,aspi-0630lr-100m-t15,fixed ind 10uh 4a 68 mohm smd,R5-E1,0,Ea,0
+248510,universal travel adaptor,universal travel adaptor,R5-A2,1,Ea,0
+799476A,acs712elctr-20a-t,acs712elctr-20a-t - ac/dc current sensor 20a,R5-A2,9,Ea,0
+243562,rc0603fr-0749k9l,res smd 49.9k ohm 1% 1/10w 0603,R5-A2,35,Ea,0
+245821,696103201002,fuseholder blocks - pcb - clip c,R5-B2,12,Ea,0
+813840A,c3216x5r1e476m160ac,cap cer 47uf 25v x5r 1206,R5-B2,1,Ea,0
+819711A,am26c32qdr,ic receiver 0/4 16soic,R5-B2,3,Ea,0
+245810,cl31a106kbhnnne,cap cer 10uf 50v x5r 1206,R5-C2,0,Ea,0
+245551,c0805c202j3gactu,cap cer 2000pf 25v c0g/np0 0805,R5-C2,17,Ea,0
+249530,smbj51a,tvs diode 51v 82.4v do214aa,R5-C2,9,Ea,0
+245561,erj-3ekf1542v,res smd 15.4k ohm 1% 1/10w 0603,R5-D2,0,Ea,0
+819706A,am26c31qdr,ic driver 4/0 16soic,R5-D2,10,Ea,0
+205076,crcw060369k8fkea,res 69.8k ohm 1/10w 1% 0603 smd,R5-D2,5,Ea,0
+246728,stm32f405vgt6tr,ic mcu 32bit 1mb flash 100lqfp (stm32f405vgt6tr),R5-A3,0,Ea,0
+244566,stm32f405rgt6,ic mcu 32bit 1mb flash 64lqfp,R5-A3,0,Ea,0
+228393,stm32f407vgt6,ic mcu 32bit 1mb flash 100lqfp,R5-A3,5,Ea,0
+819707A,7808,term screw m5 6 pin pcb,R5-E2,12,Ea,0
+260752,3557-2,fuse block blade 500v 30a pcb,R5-E2,40,Ea,0
+813534A,eca-2am470,cap alum 47uf 20% 100v radial,R5-B3,0,Ea,0
+819710A,wa-t220-101e,heatsink and clip for to-220 blk,R5-B3,0,Ea,0
+260073,smbj24a,tvs diode 24v 38.9v do214aa,R5-C3,0,Ea,0
+813533A,grm32ec72a106ke05l,cap cer 10uf 100v x7s 1210,R5-C3,74,Ea,0
+204845,crcw060375k0fkea,res 75.0k ohm 1/10w 1% 0603 smd,R5-C3,1,Ea,0
+228301,2187,smt gpio header for raspberry pi hat - 2x20 short female header,R5-D3,1,Ea,0
+227894,stacking header for pi a+/b+/pi 2/pi 3 - 2x20 extra tall heade,stacking header for pi a+/b+/pi 2/pi 3 - 2x20 extra tall header,R5-D3,4,Ea,0
+210952,1-534998-0,"conn recept 20pos .100 vert dual, female socket, through hole",R5-D3,6,Ea,0
+819709A,ekyb800ell122mmn3s,cap alum 1200uf 20% 80v radial,"R5-E3,E4,E5",12,Ea,0
+819708A,irfb52n15dpbf,mosfet n-ch 150v 51a to220ab,R5-A4,84,Ea,0
+245817,tmc5160a-ta-t,ic mtr drvr bipolar 8-60v 48tqfp (please refer to 245817_a),R5-B4,2,Ea,0
+809925A,tdcr1060m,"disp 7seg 0.39"" quad red 16dip",R5-B4,7,Ea,0
+805173A,7800,term screw m4 6 pin pcb,R5-B4,40,Ea,0
+805174A,ina2181a1idgsr,ic curr sense 2 circuit 10vssop,R5-C4,14,Ea,0
+802766A,grm32er71j106ka12l,cap cer 10uf 63v x7r 1210,R5-C4,166,Ea,0
+809926A,jb15kp-2a,switch tactile spst-no 0.05a 24v,R5-C4,7,Ea,0
+809927A,ssa-lxb525id,led array 2x5mm 5-seg red,R5-D4,7,Ea,0
+806922A,ekze101ell331mm20s,"330 µf 100 v aluminum electrolytic capacitors radial, can 5000 hrs @ 105°c",R5-D4,10,Ea,0
+805340A,cr2032vp,battery lithium 3v coin 20mm,R5-A5,2,Ea,0
+792398A,c1206c223kdractu,cap cer 0.022uf 1kv x7r 1206,R5-A5,0,Ea,0
+792399A,smw2100rjt,res smd 100 ohm 5% 2w 2616,R5-A5,4,Ea,0
+204939,cx240d5,relay ssr 5a 240vac sip,R5-B5,6,Ea,0
+816861A,opb350l250,sensor opt slot phototran pcb mt,R5-B5,5,Ea,0
+211113,rc0805fr-0721kl,res 21.0k ohm 1/8w 1% 0805 smd,R5-B5,39,Ea,0
+216270_A,eee-ha1a102p,cap alum 1000uf 10v 20% smd,R5-C5,1,Ea,0
+211021,tr3b105k050c2000,cap tant 1uf 50v 10% 1411,R5-C5,6,Ea,0
+209779,emva500ada100me55g,cap alum 10uf 50v 20% smd,R5-C5,29,Ea,0
+824991A,lm5013ddar,"6-v to 100-v input, 3.5-a non-synchronous buck dc/dc converter with ultra-low quiescent current (iq)",R5-D5,2,Ea,0
+822039A,iso1044bdr,ic transceiver half 1/1 8soic,R5-D5,3,Ea,0
+353113,tekiro tang lancip - long nose pliers 8 inch,tekiro tang lancip 8 inch / long nose pliers 8inch,R5-D5,3,Ea,0
+210955,tst-105-01-g-d,"conn header 10pos 2.54mm t/h, male, through hole",R5-A6,4,Ea,0
+000956A,0891010.nxs,fuse auto 10a 58vdc blade mini,R5-A6,3,Ea,0
+206275,c5750x7s2a106m230kb,cap cer 10uf 100v 20% x7s 2220,R5-B6,0,Ea,0
+244840,srn4018-4r7m,fixed ind 4.7uh 1.9a 84 mohm smd,R5-B6,76,Ea,0
+203308,lo t676-q2t1-24-z,led orange 606nm clr 2-plcc smd,R5-B6,4,Ea,0
+226122,smaj48ca,tvs diode 48vwm smd,R5-C6,6,Ea,0
+260889,eee-ft1h331gp,cap alum 330uf 20% 50v smd,R5-C6,43,Ea,0
+808070A,"tlp292(tpl,e",transistor output optocouplers opto isolator 3.75kv trans 6-so 4,R5-D6,100,Ea,0
+834838A,lp2950acdt-5rkg,ic reg linear 5v 100ma dpak,R5-D6,197,Ea,0
+844168A,hz0603b102r-10,ferrite bead 1 kohm 0603 1ln,R5-D6,23,Ea,0
+260605,ads1235irhbt,ic adc 24bit sigma-delta 32vqfn,R5-E6,1,Ea,0
+216228,cga3e2c0g1h562j080aa,cap cer 5600pf 50v 5% np0 0603,R5-E6,0,Ea,0
+211177,06035a221fat2a,cap cer 220pf 50v 1% np0 0603,R5-E6,0,Ea,0
+228144,cl10b223kb8nnnc,cap cer 0.022uf 50v x7r 0603,R5-D1,10,Ea,0
+813532A,08052c102kat2a,cap cer 1000pf 200v x7r 0805,R6-A1,23,Ea,0
+245753,60900213421,jumper w/test pnt 1x2pins 2.54mm,R6-A1,4,Ea,0
+813548A,"buk9k29-100e,115",mosfet 2n-ch 100v 30a lfpak56d,R6-A1,0,Ea,0
+802770A,mcs1320r015fer,res 15m ohm 1% 3/4w 0805,R6-A2,41,Ea,0
+817753A,ad8418abrmz-rl,ic curr sense 1 circuit 8msop,R6-A2,20,Ea,0
+840335A,8510-4500pl,conn rcpt 10pos 0.1 gold pcb,R6-A2,9,Ea,0
+204813,hih-4031-001,sensor humidity 5v anlg 3.5% smd,R6-A3,4,Ea,0
+844912A,thvd2412vdr,ic transceiver full 1/1 14soic,R6-A3,0,Ea,0
+831664A,evq-p2202m,switch tactile spst-no 0.02a 15v,R6-A3,25,Ea,0
+837556A,107avg063mfbj,cap alum poly 100uf 20% 63v th,R6-A4,16,Ea,0
+200366,crcw08054k99fkea,res 4.99k ohm 1/8w 1% 0805 smd,Left-Bin1,167,Ea,0
+200368,crcw080569r8fkea,res 69.8 ohm 1/8w 1% 0805 smd,Left-Bin1,19,Ea,0
+200369,"mcr10ezpf1200, crcw0805120rfkea",res 120 ohm 1/8w 1% 0805 smd,Left-Bin1,17,Ea,0
+200379,crcw0805150rfkea,res 150 ohm 1/8w 1% 0805 smd,Left-Bin1,15,Ea,0
+200380,rc0805fr-071kl,res 1k ohm 1% 1/8w 0805,Left-Bin1,188,Ea,0
+202472,rc0805fr-0724r9l,res 24.9 ohm 1/8w 1% 0805 smd,Left-Bin1,12,Ea,0
+202474,erj-1tyj301u,res 300 ohm 1w 5% 2512 smd,Left-Bin1,10,Ea,0
+203117,mi0805k110r-10,ferrite 1.5a 11 ohm 0805 smd,Right-Bin1,30,Ea,0
+203121,erj-6gey0r00v,res 0.0 ohm 1/8w 5% 0805 smd,Right-Bin1,0,Ea,0
+203124,crcw0805100rfkea,res 100 ohm 1/8w 1% 0805 smd,Right-Bin1,25,Ea,0
+203126,crcw0805220rfkea,res 220 ohm 1/8w 1% 0805 smd,Right-Bin1,19,Ea,0
+203127,crcw0805330rfkea,res 330 ohm 1/8w 1% 0805 smd,Right-Bin1,24,Ea,0
+203130,crcw0805470rfkea,res 470 ohm 1/8w 1% 0805 smd,Right-Bin1,17,Ea,0
+203140,erj-6enf1201v,res 1.20k ohm 1/8w 1% 0805 smd,Right-Bin1,1,Ea,0
+203141,crcw08051k30fkea,res 1.30k ohm .33w 1% 0805 smd,Right-Bin1,8,Ea,0
+203143,crcw08051k50fkea,res 1.50k ohm 1/8w 1% 0805 smd,Left-Bin1,13,Ea,0
+203144,crcw08051k80fkea,res 1.80k ohm 1/8w 1% 0805 smd,Left-Bin1,3,Ea,0
+203145,erj-p06j222v,res 2.2k ohm 1/2w 5% 0805 smd,Left-Bin1,2,Ea,0
+203148,crcw08053k57fkea,res 3.57k ohm 1/8w 1% 0805 smd,Left-Bin1,10,Ea,0
+203150,erj-p14j512u,res 5.1k ohm 1/2w 5% 1210 smd,Left-Bin1,2,Ea,0
+203156,crcw080515k0fkea,res 15.0k ohm 1/8w 1% 0805 smd,Left-Bin1,7,Ea,0
+203158,rc0805fr-0718k2l,res 18.2k ohm 1/8w 1% 0805 smd,Left-Bin1,7,Ea,0
+203160,erj-6enf2492v,res 24.9k ohm 1/8w 1% 0805 smd,Left-Bin1,17,Ea,0
+203162,crcw080539k0fkea,res 39.0k ohm 1/8w 1% 0805 smd,Right-Bin1,0,Ea,0
+203166,crcw0805100kfkea,res 100k ohm 1/8w 1% 0805 smd,Right-Bin1,1,Ea,0
+203167,crcw0805330kfkea,res 330k ohm 1/8w 1% 0805 smd,Right-Bin1,3,Ea,0
+203426,exb-38v103jv,res array 10k ohm 4 res 1206,Right-Bin1,42,Ea,0
+203431,rc0603fr-075k6l,res 5.6k ohm 1% 1/10w 0603,Right-Bin1,0,Ea,0
+204493,erj-l1dkf50mu,res 0.05 ohm 1/2w 1% 2010 smd,Right-Bin1,24,Ea,0
+204494,crcw080510r0fkea,res 10.0 ohm 1/8w 1% 0805 smd,Right-Bin1,2,Ea,0
+204495,crcw0805750rfkea,res 750 ohm 1/8w 1% 0805 smd,Right-Bin1,9,Ea,0
+204496,mcr10ezpf6201,res 6.20k ohm 1/8w 1% 0805 smd,Left-Bin1,4,Ea,0
+204631,crcw0805510rfkea,res 510 ohm 1/8w 1% 0805 smd,Left-Bin1,21,Ea,0
+204831,rc0603jr-070rl,res 0 ohm jumper 1/10w 0603,Left-Bin1,0,Ea,0
+204832,crcw0603100rfkea,res 100 ohm 1/10w 1% 0603 smd,Left-Bin1,0,Ea,0
+204833,rc0603fr-07560rl,res 560 ohm 1/10w 1% 0603 smd,Left-Bin1,0,Ea,0
+204834,crcw06031k00fkeac,res 1k ohm 1% 1/10w 0603,Left-Bin1,154,Ea,0
+204835,crcw06032k20fkea,res 2.20k ohm 1/10w 1% 0603 smd,Right-Bin1,83,Ea,0
+204837,crgcq0603f4k7,res 4.70k ohm 1/10w 1% 0603 smd,Right-Bin1,58,Ea,0
+204840,crcw06036k98fkea,res 6.98k ohm 1/10w 1% 0603 smd,Right-Bin1,24,Ea,0
+204843,crcw060322k1fkea,res 22.1k ohm 1/10w 1% 0603 smd,Right-Bin1,0,Ea,0
+204844,crcw060361k9fkea,res 61.9k ohm 1/10w 1% 0603 smd,Left-Bin1,23,Ea,0
+204846,crcw0603100kfkea,res 100k ohm 1/10w 1% 0603 smd,Left-Bin1,122,Ea,0
+204847,crcw06031m00jnea,res 1.0m ohm 1/10w 5% 0603 smd,Left-Bin1,28,Ea,0
+204851,erj-3ekf10r0v,res 10.0 ohm 1/10w 1% 0603 smd,Left-Bin1,299,Ea,0
+204853,mcr03ezpfx3300,res 330 ohm 1/10w 1% 0603 smd,Left-Bin1,0,Ea,0
+204937,crcw0603120rfkea,res 120 ohm 1/10w 1% 0603 smd,Left-Bin1,31,Ea,0
+205067,csrn2010fkr500,res .5ohm 1w 1% 2010 smd,Right-Bin1,37,Ea,0
+205068,rc0603fr-0730k1l,res 30.1k ohm 1/10w 1% 0603 smd,Right-Bin1,20,Ea,0
+205069,crcw060333r0fkea,res 33.0 ohm 1/10w 1% 0603 smd,Right-Bin1,3,Ea,0
+205070,crcw06031k50fkea,res 1.50k ohm 1/10w 1% 0603 smd,Right-Bin1,23,Ea,0
+205071,rc0603fr-072k7l/ 68r0067,res 2.70k ohm 1/10w 1% 0603 smd,Right-Bin1,12,Ea,0
+205072,crcw06033k30fkea,res 3.30k ohm 1/10w 1% 0603 smd,Right-Bin1,53,Ea,0
+205073,crcw06035k90fkea,res 5.90k ohm 1/10w 1% 0603 smd,Right-Bin1,7,Ea,0
+205074,crcw060315k8fkea,res 15.8k ohm 1/10w 1% 0603 smd,Left-Bin1,25,Ea,0
+205075,crcw060327k0jnea,res 27k ohm 1/10w 5% 0603 smd,Left-Bin1,30,Ea,0
+209616,erj-6enf7501v,res 7.5k ohm 1/8w 1% 0805 smd,Left-Bin1,2,Ea,0
+209720,exb-38v472jv,res array 4 res 4.7k ohm 1206,Left-Bin1,69,Ea,0
+209725,lrc-lr2512lf-01-r200-f,res .200 ohm 2w 1% 2512 smd,Left-Bin1,20,Ea,0
+209733,erj-3ekf5102v,res 51.0k ohm 1/10w 1% 0603 smd,Left-Bin1,19,Ea,0
+209753,erj-3geyj221v,res 220 ohm 1/10w 5% 0603 smd,Right-Bin1,0,Ea,0
+209754,erj-6geyj222v,res 2.2k ohm 1/8w 5% 0805 smd,Right-Bin1,14,Ea,0
+209761,crcw06031k10fkea,res 1.10k ohm 1/10w 1% 0603 smd,Right-Bin1,34,Ea,0
+209762,crcw0603130rfkea,res 130 ohm 1/10w 1% 0603 smd,Right-Bin1,35,Ea,0
+209763,rc0603fr-077k5l,res 7.50k ohm 1/10w 1% 0603 smd,Right-Bin1,4,Ea,0
+209765,crcw060375r0fkea,res 75.0 ohm 1/10w 1% 0603 smd,Right-Bin1,2,Ea,0
+209771,rc0603fr-074r99l,res 4.99 ohm 1/10w 1% 0603,Right-Bin1,132,Ea,0
+209778,rc0603fr-0730kl,res 30.0k ohm 1/10w 1% 0603 smd,Left-Bin1,30,Ea,0
+210229,res 47 ohm - r0805,res 47 ohm - r0805,Left-Bin1,26,Ea,0
+210387_A,era-3aeb622v,res smd 6.2k ohm 0.1% 1/10w 0603,Left-Bin1,2,Ea,0
+80,#N/A,#N/A,Left-Bin1,46,Ea,0
+210501,"crcw060339k0fkea, erj-3ekf3902v",res 39.0k ohm 1/10w 1% 0603 smd,Left-Bin1,34,Ea,0
+210937,crcw060320k0fkea,res 20.0k ohm 1/10w 1% 0603 smd,Left-Bin1,0,Ea,0
+210948,erj-6enf4023v,res 402k ohm 1/8w 1% 0805 smd,Left-Bin1,10,Ea,0
+210951,mcr50jzhf1000,res 100 ohm 3/4w 1% 2010 smd,Left-Bin1,2,Ea,0
+210972,exb-38v102jv,res array 1k ohm 4 res 1206,Right-Bin1,4,Ea,0
+210975,exb-38v104jv,res array 4 res 100k ohm 1206,Right-Bin1,5,Ea,0
+210980,crcw06032k00fkea,res smd 2k ohm 1% 1/10w 0603,Right-Bin1,32,Ea,0
+210981,erj-3ekf5101v,res 5.1k ohm 1/10w 1% 0603 smd,Right-Bin1,0,Ea,0
+210983,erj-3ekf1202v,res smd 12k ohm 1% 1/10w 0603,Right-Bin1,1,Ea,0
+210986,rc0603fr-0768kl,res 68.0k ohm 1/10w 1% 0603 smd,Right-Bin1,1,Ea,0
+211011,erj-3ekf3741v,res smd 3.74k ohm 1% 1/10w 0603,Right-Bin1,34,Ea,0
+211012,erj-3ekf5621v,res smd 5.62k ohm 1% 1/10w 0603,Right-Bin1,137,Ea,0
+211014,erj-3ekf8200v,res 820 ohm 1/10w 1% 0603 smd,Left-Bin1,30,Ea,0
+211040,exb-38v153jv,res array 15k ohm 4 res 1206,Left-Bin1,75,Ea,0
+211095,erj-3ekf3481v,res 3.48k ohm 1/10w 1% 0603 smd,Left-Bin1,21,Ea,0
+211096,erj-3ekf3901v,res 3.9k ohm 1/10w 1% 0603 smd,Left-Bin1,0,Ea,0
+211098,erj-3ekf6491v,res 6.49k ohm 1/10w 1% 0603 smd,Left-Bin1,1,Ea,0
+211100,erj-3ekf2262v,res 22.6k ohm 1/10w 1% 0603 smd,Left-Bin1,23,Ea,0
+211101,erj-3ekf2003v,res 200k ohm 1/10w 1% 0603 smd,Left-Bin1,17,Ea,0
+211102,crcw1206316rfkea,res 316 ohm 1/4w 1% 1206 smd,Left-Bin1,8,Ea,0
+211116,rmcf0805ft49k9,res 49.9k ohm 1/8w 1% 0805,Right-Bin1,26,Ea,0
+211184,rc0603fr-07470rl,res 470 ohm 1/10w 1% 0603 smd,Right-Bin1,4,Ea,0
+211185,rc0603fr-0714kl,res 14.0k ohm 1/10w 1% 0603 smd,Right-Bin1,10,Ea,0
+211186,rc0603fr-0724k9l,res 24.9k ohm 1/10w 1% 0603 smd,Right-Bin1,0,Ea,0
+211188,rc0603fr-0756kl,res 56k ohm 1/10w 1% 0603 smd,Right-Bin1,43,Ea,0
+213650,crcw12100000z0ea,res 0.0 ohm 1/2w jump 1210 smd,Right-Bin1,11,Ea,0
+213652,rc0603fr-0715kl,res 15.0k ohm 1/10w 1% 0603 smd,Right-Bin1,85,Ea,0
+213653,rc0603fr-0747rl,res 47.0 ohm 1/10w 1% 0603 smd,Left-Bin1,52,Ea,0
+213658,crcw080582r0fkea,res 82.0 ohm 1/8w 1% 0805 smd,Left-Bin1,8,Ea,0
+214016,erj-3ekf1201v,res 1.20k ohm 1/10w 1% 0603 smd,Left-Bin1,11,Ea,0
+214017,erj-3ekf2401v,res 2.40k ohm 1/10w 1% 0603 smd,Left-Bin1,20,Ea,0
+214018,erj-3ekf24r9v,res 24.9 ohm 1/10w 1% 0603 smd,Left-Bin1,1,Ea,0
+216210,yc164-jr-07130rl,res array 130 ohm 4 res 1206,Left-Bin1,8,Ea,0
+216211,yc164-jr-0775rl,res array 75 ohm 4 res 1206,Left-Bin1,8,Ea,0
+216234,crl2010-fw-r680elf,res 0.68 ohm 1/2w 1% 2010 smd,Left-Bin1,0,Ea,0
+208028,crcw080530k0fkea,res 30.0k ohm 1/8w 1% 0805 smd,Left-Bin1,0,Ea,0
+216244,rc0603fr-0753k6l,res 53.6k ohm 1/10w 1% 0603 smd,Right-Bin1,51,Ea,0
+216246,crcw201015r0fkefhp,res 15.0 ohm 1w 1% 2010 smd,Right-Bin1,6,Ea,0
+216259,fc0603e1000bst1,res 100 ohm 125mw .1% 0603 smd (high frequency),Right-Bin1,2,Ea,0
+216272,rc0603fr-0716k5l,res 16.5k ohm 1/10w 1% 0603,Right-Bin1,0,Ea,0
+216282,erj-3ekf1623v,res 162k ohm 1/10w 1% 0603 smd,Right-Bin1,7,Ea,0
+216283,erj-3ekf9092v,res 90.9k ohm 1/10w 1% 0603 smd,Right-Bin1,21,Ea,0
+226057,erj-3ekf1372v,res smd 13.7k ohm 1% 1/10w 0603,Right-Bin1,10,Ea,0
+226058,erj-3ekf3402v,res smd 34k ohm 1% 1/10w 0603,Right-Bin1,48,Ea,0
+226116,c3216x7s2a225k160ab,cap cer 2.2uf 100v 10% x7s 1206,Left-Bin2,161,Ea,0
+200388,598-8091-107f,"led; 0603 smt led, blue, ingan, water clear lens, 140 deg viewing angle",Left-Bin2,0,Ea,0
+202471,c3216x7r1e106k160ab,cap cer 10uf 25v 10% x7r 1206,Left-Bin2,6,Ea,0
+203094,c0805c180j5gactu,cap cer 18pf 50v 5% np0 0805,Left-Bin2,31,Ea,0
+203098,c0805c102k5ractu,cap cer 1000pf 50v 10% x7r 0805,Left-Bin2,0,Ea,0
+203099,c0805c103k2ractu,cap cer 10000pf 200v x7r 0805,Left-Bin2,0,Ea,0
+203100,c0805c333k5ractu,cap cer 0.033uf 50v 10% x7r 0805,Left-Bin2,2,Ea,0
+203103,ecj-2fb1e105k,cap cer 1uf 25v 10% x5r 0805,Left-Bin2,0,Ea,0
+203104,c0805c475k8pactu,cap cer 4.7uf 10v 10% x5r 0805,Left-Bin2,0,Ea,0
+203106,tpsb107k006r0250,cap tant 100uf 6.3v 10% 1210,Left-Bin2,18,Ea,0
+203305,aa3528qbs/d,led 3.5x2.8mm 470nm blue clr smd,Left-Bin2,346,Ea,0
+203306,ls t676-p2s1-1-z,led 3.5x2.8mm 625nm red clr smd,Left-Bin2,16,Ea,0
+203307,aa3528cgsk,led 3.5x2.8mm 570nm grn clr smd,Left-Bin2,0,Ea,0
+204826,lmk107bj106maltd,cap cer 10uf 10v 20% x5r 0603,Left-Bin2,59,Ea,0
+204827,f951v105msaaq2,cap tant 1uf 35v 20% 1206,Left-Bin2,0,Ea,0
+205063,c0603c101j5gactu,cap cer 100pf 50v 5% np0 0603,Left-Bin2,101,Ea,0
+205064,taja476k006rnj,cap tant 47uf 6.3v 10% 1206,Left-Bin2,53,Ea,0
+208047,cc0805jknpo9bn562,cap cer 5600pf 50v 5% np0 0805,Left-Bin2,0,Ea,0
+209630,t491b156k025at,cap tant 15uf 25v 10% 1411,Left-Bin2,24,Ea,0
+209631,tajb226k020rnj,cap tant 22uf 20v 10% 1210,Left-Bin2,1,Ea,0
+211169,bgx 50a e6327,bridge rect 1p 70v 140ma sot143,Left-Bin2,27,Ea,0
+214019,erj-3ekf6041v,res 6.04k ohm 1/10w 1% 0603 smd,Left-Bin2,4,Ea,0
+209731,c1608c0g1h150j080aa,cap cer 15pf 50v 5% np0 0603,Left-Bin2,4,Ea,0
+209772,wsl2010r0150fea18,current sense resistors 1w .015 1% 100ppm,Left-Bin2,51,Ea,0
+210970,apt1608srcprv,led 1.6x0.8mm 640nm red clr smd,Left-Bin2,4,Ea,0
+211162,cga3e3x7r1h224k080ab,cap cer 0.22uf 50v 10% x7r 0603,Left-Bin2,58,Ea,0
+211178,cl10c070cb8nnnc,cap cer 7pf 50v np0 0603,Left-Bin2,11,Ea,0
+213644,cl21a225kb9lnnc,cap cer 2.2uf 50v x5r 0805,Left-Bin2,0,Ea,0
+214015,c1608x5r1h224k080ab,cap cer 0.22uf 50v y5v 0603,Left-Bin2,1,Ea,0
+214024,c1608x5r0j335k ; c0603c335k9pac7867,cap cer 3.3uf 6.3v 10% x5r 0603,Left-Bin2,5,Ea,0
+216257,600s200ft250xt,cap cer 20pf 250v 1% np0 0603 (high frequency),Left-Bin2,6,Ea,0
+201069,vs-10mq060ntrpbf,diode schottky 60v 1.5a sma,Right-Bin2,1,Ea,0
+204396,emk212bj106kg-t,cap cer 10uf 16v x5r 0805,Right-Bin2,10,Ea,0
+204819,c0603c180j5gactu,cap cer 18pf 50v 5% np0 0603,Right-Bin2,190,Ea,0
+204820,cc0603krx7r9bb102,cap cer 1000pf 50v 10% x7r 0603,Right-Bin2,134,Ea,0
+204823,c0603c393k1ractu,cap cer 0.039uf 100v x7r 0603,Right-Bin2,5,Ea,0
+204825,cc0603zry5v6bb225,cap cer 2.2uf 10v y5v 0603,Right-Bin2,87,Ea,0
+210963,06036d475kat2a,cap cer 4.7uf 6.3v x5r 10% 0603,Right-Bin2,4,Ea,0
+210964,grm1555c1h180jz01d,cap cer 18pf 50v 5% c0g 0402,Right-Bin2,3,Ea,0
+210965,298d105x0016m2t,cap tant 1uf 16v 20% 0603,Right-Bin2,13,Ea,0
+210998,tcm0j475m8r,cap tant 4.7uf 20% 6.3v 0603,Right-Bin2,5,Ea,0
+211001,umk107bj105ka-t,cap cer 1uf 50v 10% x5r 0603,Right-Bin2,33,Ea,0
+211002,ecj-1vc1h470j,cap cer 47pf 50v 5% np0 0603,Right-Bin2,0,Ea,0
+211003,06033a471jat2a,cap cer 470pf 25v 5% np0 0603,Right-Bin2,11,Ea,0
+211019,t491a106m020at,cap tant 10uf 20v 20% 1206,Right-Bin2,36,Ea,0
+225664,apg1608zgc,led 1.6x0.8mm 525nm grn clr smd,Right-Bin2,1,Ea,0
+226934,erj-3ekf6803v,res smd 680k ohm 1% 1/10w 0603,Right-Bin2,38,Ea,0
+260204,gqm1875c2e100jb12d,cap cer 10pf 250v c0g/np0 0603,Right-Bin2,15,Ea,0
+225759,apt1608sgc,standard leds - smd green water clear,Right-Bin2,0,Ea,0
+226052,grm21br71h474ka88l,cap cer 0.47uf 50v 10% x7r 0805,Left-Bin2,0,Ea,0
+226271,c3216x5r1v226m160ac,cap cer 22uf 35v 20% x5r 1206,Right-Bin2,13,Ea,0
+226276,erj-3ekf4422v,res smd 44.2k ohm 1% 1/10w 0603,Left-Bin2,89,Ea,0
+226452,crcw06039k53fkea,res smd 9.53k ohm 1% 1/10w 0603,Left-Bin2,22,Ea,0
+226461,mi0805m221r-10,ferrite chip power 220 ohm smd,Left-Bin2,1,Ea,0
+226642,crcw06031k87fkea,res smd 1.87k ohm 1% 1/10w 0603,Left-Bin2,30,Ea,0
+226717,cas-220tb,slide switch dpdt gullwing 6v,Right-Bin2,3,Ea,0
+226789,c0603c222k2rac7867,cap cer 2200pf 100v x7r 0603,Right-Bin2,0,Ea,0
+227581,grm21br61a476me15l,cap cer 47uf 10v x5r 0805,Right-Bin2,51,Ea,0
+227583,c1608jb1v225k080ac,cap cer 2.2uf 35v jb 0603,Right-Bin2,0,Ea,0
+228055,erj-14yj103u,res smd 10k ohm 5% 1/2w 1210,Left-Bin2,12,Ea,0
+228145,c2012jb1v106k085ac,cap cer 10uf 35v x5r 0805,Right-Bin2,0,Ea,0
+228146,c3216jb1e476m160ac ; c3216x5r1e476m160ac,cap cer 47uf 25v jb 1206,Left-Bin2,8,Ea,0
+228299,rc0603fr-07442kl,"res smd 442k ohm 1% 1/10w 0603 442k ohm ±1% 0.1w, 1/10w chip resistor 0603 (1608 metric) moisture resistant thick film",Left-Bin2,64,Ea,0
+229855,cl21a226maqnnne,cap cer 22uf 25v x5r 0805,Left-Bin2,20,Ea,0
+243415,c0603c182k5ractu,cap cer 1800pf 50v x7r 0603,Left-Bin2,19,Ea,0
+243416,cl10c510jb8nnnc,cap cer 51pf 50v c0g/np0 0603,Left-Bin2,4,Ea,0
+243420,erj-3ekf1403v,res smd 140k ohm 1% 1/10w 0603,Right-Bin2,44,Ea,0
+243421,rc0603fr-07249kl,res smd 249k ohm 1% 1/10w 0603,Right-Bin2,2,Ea,0
+245809,umk107b7474ka-tr,cap cer 0.47uf 50v x7r 0603,Left-Bin2,83,Ea,0
+245811,ktr03ezpf2r20,res smd 2.2 ohm 1% 1/10w 0603,Right-Bin2,0,Ea,0
+245813,erj-8bwfr075v,res 0.075 ohm 1% 1w 1206,Right-Bin2,24,Ea,0
+245814,grm188r61e225ka12d,cap cer 2.2uf 25v x5r 0603,Left-Bin2,41,Ea,0
+246494,rc0603fr-07324kl,res smd 324k ohm 1% 1/10w 0603,Right-Bin2,2,Ea,0
+246496,rc0603fr-07806rl,res smd 806 ohm 1% 1/10w 0603,Right-Bin2,4,Ea,0
+210340,era-3ahd220v,res smd 22 ohm 0.5% 1/10w 0603,Right-Bin2,0,Ea,0
+245550,rc0603fr-07267kl,res 267k ohm 1% 1/10w 0603,Right-Bin2,0,Ea,0
+246829,cc0805krx7r0bb223,cap cer 0.022uf 100v x7r 0805,Left-Bin2,3,Ea,0
+249529,cc0603krx7r9bb122,cap cer 1200pf 50v x7r 0603,Left-Bin2,0,Ea,0
+260653,cc0805krx7r9bb683,cap cer 0.068uf 50v x7r 0805,Right-Bin2,0,Ea,0
+910617,cl10c1r2cb8nnnc,cap cer 1.2pf 50v np0 0603,Right-Bin2,25,Ea,0
+250692,cga3e2c0g1h222j080ae,"2200pf ±5% 50v ceramic capacitor c0g, np0 0603 (1608 metric)",Right-Bin2,0,Ea,0
+260545,grm21br61e226me44l,cap cer 22uf 25v x5r 0805,Right-Bin2,1,Ea,0
+260110,grt188r6ya475ke13d,cap cer 4.7uf 35v x5r 0603,Right-Bin2,7,Ea,0
+828227A,vj0603y102kxbac,cap cer 1000pf 100v x7r 0603,Left-Bin2,68,Ea,0
+810193A,erj-3ekf2153v,res smd 215k ohm 1% 1/10w 0603,Left-Bin2,13,Ea,0
+810194A,erj-3ekf3653v,res smd 365k ohm 1% 1/10w 0603,Left-Bin2,6,Ea,0
+824191A,stm32h725rgv3,arm microcontrollers - mcu high-performance & dsp dp-fpu arm cortex-m7 1 mbyte flash 564 kbytes ram 550 mhz,Right-Bin2,0,Ea,0
+829163A,dsk310,100v 850mv@3a 3a sod-123fl schottky barrier diodes (sbd) rohs,Right-Bin2,89,Ea,0
+824690A,yff21ac1c474mt0y0n,automotive grade feed through fi,Right-Bin2,2,Ea,0
+834717A,c2012x5r1v226m125ac,cap cer 22uf 35v x5r 0805,Right-Bin2,23,Ea,0
+837557A,yff18pw0j474mt0h0n,cap feedthru 0.47uf 6.3v 0603,Right-Bin2,22,Ea,0
+841220A,grm1885c1h332ja01d,c0603_c_3.3nf 50v,Right-Bin2,0,Ea,0
+841227A,d1wel0805cr080f-t5,res 0.08 ohm 1% 3/4w 0805,Right-Bin2,4,Ea,0
+226350,rc0603fr-0739k2l,res smd 39.2k ohm 1% 1/10w 0603,Right-Bin2,135,Ea,0
+200364,"hef4051bt,653",ic mux/demux 8x1 16soic,Left-Bin3,1,Ea,0
+200325,sn74ahct1g00dbvr,logic gates single 2-input,Left-Bin3,0,Ea,0
+200358,cd74hc14m96,inverters hex schmitt trigger,Left-Bin3,15,Ea,0
+200361,mmbt4401-7-f,trans npn 350mw 40v smd sot23-3,Left-Bin3,24,Ea,0
+200362,mmbt3906-7-f,trans pnp 40v 300mw smd sot23-3,Left-Bin3,39,Ea,0
+200370,smbj5.0a-tr,tvs 600w 5.0v uni-dir do-214aa,Left-Bin3,22,Ea,0
+200375,x9313ws,ic digital pot 10k 32tp 8soic,Left-Bin3,1,Ea,0
+201077,max232acse+,ic 2dvr/2rcvr rs232 5v 16-soic,Left-Bin3,4,Ea,0
+201078,sn65als180dr,ic diff drvr/rcvr pair 14-soic,Right-Bin3,1,Ea,0
+203063,lm555cm,ic osc sgl timer 100khz 8-soic,Right-Bin3,0,Ea,0
+203064,am26c31id,ic quad diff line drvr 16-soic,Right-Bin3,29,Ea,0
+203065,am26c32cd,ic line receiver,Right-Bin3,39,Ea,0
+203066,msp430f2013ipwr,ic mcu 16bit 2k flash 14-tssop,Right-Bin3,3,Ea,0
+203068,ft2232d-reel,uart interface ic usb to parallel fifo w/usb to serial uart,Right-Bin3,5,Ea,0
+203070,tps2044ad,ic quad pwr dist sw 16-soic,Right-Bin3,6,Ea,0
+203072,595-tps77501d,ic adj 500ma ldo reg 8-soic,Left-Bin3,13,Ea,0
+203079,tlv2462cdr,ic opamp gp r-r 6.4mhz 8soic,Left-Bin3,30,Ea,0
+203289,sn74ahc1g14dbvr,ic inverter schmitt sot23 - 74hct1g14,Left-Bin3,87,Ea,0
+203291,cd74hct08m,"ic, quad and gate, 2i/p, soic-14",Left-Bin3,3,Ea,0
+203292,cd74hct86m         cd74hct86m,"logic circuit, quad 2-input xor, hct-cmos, 14 pin, plastic, sop",Left-Bin3,7,Ea,0
+203294,"74hct238d,652",ic 3-8 line decoder/demux 16soic,Left-Bin3,17,Ea,0
+203296,tlc3704cd,ic volt comparator quad 14-soic,Left-Bin3,3,Ea,0
+203300,irlr2905zpbf-hxy,"mosfet n-ch 55v 42a dpak (this item was obsolete, and the replacement is 246682)",Right-Bin3,19,Ea,0
+203301,irf5210pbf,single p-channel -100 v 200 w 180 nc power mosfet flange mount - to-220ab,Right-Bin3,0,Ea,0
+203338,cd74hct00m,ic quad 2-in nand gate 14-soic,Right-Bin3,7,Ea,0
+204264,irfr5305trpbf,mosfet p-ch 55v 31a dpak,Right-Bin3,13,Ea,0
+204276,mc14521bdg,logic- 24-stage frequency divider log cmos osilatr 24stage,Right-Bin3,1,Ea,0
+204490,irf7805ztrpbf,mosfet n-ch 30v 16a 8-soic,Right-Bin3,10,Ea,0
+204491,ir2183strpbf,ic driver half bridge 8soic,Left-Bin3,2,Ea,0
+204718,tps76801qd,ic adj 1a ldo reg 8-soic,Left-Bin3,10,Ea,0
+204799,mic5800ym-tr,ic drvr latch 4bit par in 14soic,Left-Bin3,2,Ea,0
+204802,max3232cue ; max3232cue+ ; max3232cue+t,ic rs232 transcvr 16-16tssop - rs232,Left-Bin3,3,Ea,0
+204804,ft232rl-reel,ic usb to serial uart 28-ssop,Left-Bin3,0,Ea,0
+204806,tps767d318pwp,ic dual 1.8/3.3 ldo reg 28-htsso,Left-Bin3,7,Ea,0
+204808,lm22672mre-5.0/nopb,ic reg buck 5v 1a 8sopwrpad,Left-Bin3,3,Ea,0
+204809,tlv2464cpwr,op amps quad low power rail-to-rail i/o,Left-Bin3,30,Ea,0
+204814,asi301q,audio indicators & alerts 12.8mm sq 5v,Right-Bin3,2,Ea,0
+204817,b240a-13-f,diode schottky 40v 2a sma,Right-Bin3,25,Ea,0
+208695,lt3518efe#pbf,ic led drivr automotive 16-tssop lt3518efe#pbf,Right-Bin3,14,Ea,0
+208724,ltv-356t,optoisolator 3.75kv trans 4-sop,Right-Bin3,2,Ea,0
+208988,tl1963a-33dcyr,ic reg ldo 3.3v 1.5a sot223,Right-Bin3,18,Ea,0
+208989,lt1460kcs3-3.3#trmpbf,ic vref series 3.3v sot23-3,Right-Bin3,18,Ea,0
+209769,ad8210yrz-reel7,ic current monitor 0.5% 8soic,Right-Bin3,80,Ea,0
+209770,sn65hvd232dr,ic can transceiver 3.3v 8-soic,Left-Bin3,21,Ea,0
+209775,max6103eur+t,ic vref series 3v sot-23-3,Left-Bin3,60,Ea,0
+210482,74act14mtr,ic hex inverter - 74act14,Left-Bin3,0,Ea,0
+210945,tps767d301pwpr,3.3 voltage regulator 1a - tps767d301,Left-Bin3,7,Ea,0
+210947,lt3092est#pbf,ic current source 1% sot223-3,Left-Bin3,20,Ea,0
+210967,abm3-12.000mhz-b2-t,crystal 12.000mhz 18pf smd,Left-Bin3,10,Ea,0
+210988,usb2514b-aezc,ic usb 2.0 4port hub ctlr 36qfn,Left-Bin3,10,Ea,0
+210989,sn74lvc8t245pwr,ic bus transcvr 8bit 24tssop,Right-Bin3,65,Ea,0
+210990,xc6210b332mr-g,ic reg ldo 3.3v sot-25,Right-Bin3,5,Ea,0
+210991_A,93lc46b/sn,ic eeprom 1kbit 2mhz 8soic,Right-Bin3,5,Ea,0
+210994,ft2232hl-tray or ft2232hl-reel,ic usb uart/fifo dual hs 64lqfp,Right-Bin3,9,Ea,0
+210996,mcp1826s-1202e/db,ic ldo reg 1a 1.2v sot223-3,Right-Bin3,0,Ea,0
+211015,mc74hc1g32dtt1g,ic gate or sgl 2input sot23-5,Right-Bin3,18,Ea,0
+211041,24lc08b-i/sn,ic eeprom 8kbit 400khz 8soic,Right-Bin3,23,Ea,0
+211044,"pmeg4010ceh,115",diode schottky 40v 1a sod123f,Left-Bin3,12,Ea,0
+211112,70017787,mosfet p-ch 55v 11a dpak - irfr9024,Left-Bin3,11,Ea,0
+213647,sn74lvc1g27dbvr,ic sngl 3in pos-nor gate sot23-6,Left-Bin3,10,Ea,0
+216235,tms320f28069pnt,ic mcu 32bit 256kb flash 80lqfp,Left-Bin3,1,Ea,0
+216245,msp430f2274idar,ic mcu 16bit 32k flash 38-tssop,Left-Bin3,11,Ea,0
+216266,sn65lvds1dbvr,ic high diff line driver sot23-5,Left-Bin3,0,Ea,0
+216274,drv8412ddwr,ic bridge driver par 44htssop,Left-Bin3,7,Ea,0
+216683,tps63070rnmr,ic reg bck bst adj 2a 15vqfn,Left-Bin3,2,Ea,0
+225665,"74hct2g14gv,125",inverters 5v dual inverting,Right-Bin3,22,Ea,0
+225891,sn74lvc1t45dbvr,translation - voltage levels singleb dual-supply bus trans,Right-Bin3,0,Ea,0
+226227,296-16845-1-nd,ic bus transcvr 2bit n-inv sm8,Right-Bin3,0,Ea,0
+226230,rtr030n05tl,mosfet n-ch 45v 3a tsmt3,Right-Bin3,0,Ea,0
+226269,c1608x5r1a226m080ac,cap cer 22uf 10v 20% x5r 0603,Right-Bin2,23,Ea,0
+226357,lm3406hvmhx/nopb,"ic led driver dc dc regulator pwm dimming 1.5a automotive, lighting 14-htssop",Right-Bin3,0,Ea,0
+203154,crcw080510k0fkea,resistor 10.0k ohm 1/8w 1% 0805 smd,Right-Bin2,7,Ea,0
+226453,584-adp1716armz1.1r7,linear voltage regulators ic 500ma ldo cmos w/ tracking,Right-Bin3,7,Ea,0
+226607,ina826aidgkr,ic opamp instr 1mhz rro 8vssop,Right-Bin3,46,Ea,0
+226644,tps7a4533dcqr,ic reg ldo 3.3v 1.5a sot223-6,Left-Bin3,39,Ea,0
+226798,tps54560dda or tps54560ddar,ic reg buck split rail 8sopwrpad,Left-Bin3,57,Ea,0
+228656,mbrd5h100t4g,diode schottky 100v 5a dpak,Left-Bin3,85,Ea,0
+229881,sn6501dbvr,ic reg conv pwr supplies sot23-5,Left-Bin3,0,Ea,0
+229882,tps76350dbvr,ic reg linear 5v 150ma sot23-5,Left-Bin3,9,Ea,0
+229883,iso1050dwr,ic txrx isolated can 5v 16soic,Right-Bin3,3,Ea,0
+240939,abm3-8.000mhz-b4y-t,crystal 8.0000mhz 18pf smd,Right-Bin3,60,Ea,0
+241098,lm7322mm/nopb,ic opamp gp 20mhz rro 8vssop,Right-Bin3,7,Ea,0
+243014,ds3231s#t&r,ds3231s#t&rct-nd ic rtc clk/calendar i2c 16-soic,Right-Bin3,0,Ea,0
+243424,max9013esa+,ic comp low pwr sngl ttl 8soic,Right-Bin3,6,Ea,0
+244512,497-16227-5-nd,ic ctrlr voltage/current 16-soic,Right-Bin3,4,Ea,0
+244637,296-1211-1-nd,ic ff d-type dual 1bit 14soic,Right-Bin3,8,Ea,0
+244756,ua9637acdr / ua9637acdrg4,ic dual diff line rcvr 8-soic,Left-Bin3,12,Ea,0
+244758,ua9638cdr,ic dual hs diff line drvr 8-soic,Left-Bin3,6,Ea,0
+245790,sn75179bdr,ic diff drvr/rcvr pair 8-soic,Left-Bin3,22,Ea,0
+245816,sn74lvc3g17dcur,ic buffer non-invert 5.5v us8,Left-Bin3,0,Ea,0
+245919_A,cb3lv-3c-16m0000,xtal osc xo 16.0000mhz hcmos ttl,Left-Bin3,9,Ea,0
+246125,ltc4041iufd#pbf / ltc4041eufd#pbf,power management specialised - pmic 2.5a supercapacitor backup power manager,Left-Bin3,0,Ea,0
+246130,sis488dn-t1-ge3,sis488dn,Left-Bin3,5,Ea,0
+246488,74lv17apwj,ic buf non-invert 5.5v 14tssop,Left-Bin3,0,Ea,0
+246491,fds8858cz,mosfet n/p-ch 30v 8.6a/7.3a 8-so,Right-Bin3,6,Ea,0
+246498,ltc6994cs6-1#trmpbf,ic delay block 8tap prog tsot23,Right-Bin3,0,Ea,0
+246682,irlr2905ztrpbf,mosfet n-ch 55v 42a dpak,Right-Bin3,31,Ea,0
+246731,v35pw10-m3/i,diode schottky 100v 35a slimdpak,Right-Bin3,7,Ea,0
+246762,sis476dn-t1-ge3,mosfet n-ch 30v 40a 1212-8 pwr,Right-Bin3,8,Ea,0
+246830,tmc2160a-ta-t,ic stepper motor drv spi s/d (tmc2160-ta-t),Left-Bin3,14,Ea,0
+246831,tmc4361a-la-t,ic motor driver 3.3v/5v 40qfn (tmc4361a-la-t),Left-Bin3,11,Ea,0
+260260,dmth6016lsdq-13,mosfet 2 n-channel 60v 7.6a 8so,Left-Bin3,82,Ea,0
+260609,tps2492pwr,ic hot swap ctrlr gp 14tssop,Right-Bin3,1,Ea,0
+270027,max5033dasa+t,ic reg buck adj 0.5a 8soic,Left-Bin3,14,Ea,0
+270212,ucc5350mcdr,dgtl iso 3kv 1ch gate drvr 8soic,Left-Bin3,7,Ea,0
+270213,acs711klctr-25ab-t,sensor current hall 25a ac/dc,Left-Bin3,3,Ea,0
+270218,max6665asa40+,thermostat 40deg act hi/lo 8soic,Right-Bin3,8,Ea,0
+270895A,lm5085qmye/nopb,ic reg ctrlr buck 8msop,Right-Bin3,11,Ea,0
+296007,ina826aidgkr*,ic inst amp 1 circuit 8vssop (don't use),Left-Bin3,0,Ea,0
+910381,lt1963aes8-3.3#pbf,ic reg ldo 3.3v 1.5a 8-soic,Right-Bin3,4,Ea,0
+910481,mcp23s08-e/ss,"ic i/o expander, 8bit, 10mhz, ssop-20",Right-Bin3,2,Ea,0
+910583,lt1396cs8#pbf*,ic currnt feedbck amp dual 8soic,Right-Bin3,3,Ea,0
+910614,max9374aeka+t,translation - voltage levels differential lvpecl to lvds translator,Right-Bin3,25,Ea,0
+910658,tlc3702cdr,ic dual v comp 8-soic,Right-Bin3,6,Ea,0
+247073,24lc16b-i/sn,ic eeprom 16k i2c 400khz 8soic,Left-Bin3,0,Ea,0
